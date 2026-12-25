@@ -202,7 +202,10 @@ The board replaces the wiring inside the case. The radio boards are the same bou
 - **Order:** 2 layers, 1.6 mm, lead-free finish. The shop part numbers are left empty, so choose the parts and check their direction in the maker's preview.
 - **What differs from the wiring:** D0 does not reach the radio board, so **no pin has to be cut**. A transistor guards against a reversed battery, and there are capacitors at the radio and at the mast's supply.
 - **Plugs:** `BATTERY` is JST PH, 2-pin. `SOLAR` is JST XH, 2-pin. `HEAT SW` is XH, 3-pin, and uses the outer two. `MAST` is XH, 6-pin, in the same order as the table above. The cell and the panel need these plugs in place of the ones in the parts list. The pressure board is soldered to the four holes marked `PRESSURE` with short wires.
-- **In the case:** the board lies on 2.5 mm foam tape that does not conduct, held by the tray's cable ties. It needs the 38 mm hood. The height of the radio boards is our estimate, so measure yours first.
+- **In the case:** the board needs the 38 mm hood. The height of the radio boards is our estimate, so measure yours first.
+  1. **Cut every soldered pin under the board to 2 mm or less, and stick insulating (Kapton) tape over the heads of the tray's three steel screws.** By our drawing the nearest pins pass only about 0.3 mm from two of them, and a touch could short the supply.
+  2. Lay the board on 2.5 mm thick foam tape that does not conduct. No screws here, because the battery is right below.
+  3. Stick a pad of soft foam, about 10 × 15 mm and **5 mm thick**, on top of the LoRa board, clear of the sunshade's nuts. The closed hood then keeps the board down. The gap there is about 4 mm by our drawing, and the pad should be 1 to 1.5 mm thicker than your gap, so that it only touches lightly. Cable ties cannot hold this board.
 
 **Building it**
 
@@ -271,9 +274,9 @@ Throw a part away if it cracks, creaks or shows white marks. The pulls are about
 
 16. Bolt the other pole socket under the wind plate with four countersunk M4 × 30 mm bolts. Now put the other wire rope through the two small holes under the case's place, so that it lies in the groove on top and both ends hang down.
 17. From below, screw the mast to the wind plate with four **M2.5 × 14 mm** screws, and the empty case base with four **M2.5 × 10 mm** screws.
-18. Strap both boards to the tray and do all the wiring there, or fit the [circuit board](#circuit-board). Stick the pressure board beside the radio with foam tape. Solder on the panel's plug, the heat switch on wires long enough to reach the battery, and the **6-wire cable with the mast plug**, which goes down through the hole under the case and ends about 20 cm below it.
+18. For hand wiring, strap the two joined radio boards to the tray with a cable tie through the two slots beside them, and do all the wiring there. Fix the strip board with foam tape, and use no cable tie over the battery. Or prepare the [circuit board](#circuit-board), which goes onto the tray in step 20. Stick the pressure board beside the radio with foam tape. Solder on the panel's plug, the heat switch on wires long enough to reach the battery, and the **6-wire cable with the mast plug**, which goes down through the hole under the case and ends about 20 cm below it.
 19. Screw the sunshade to the hood through the spacers with the four M2.5 × 12 mm screws, nuts inside the hood. Bond in the panel, lead its wires through the wire sleeve, and solder on their plug. Seal the panel's edge, the sleeve and the screws with silicone. Stick the LoRa antenna flat inside the hood's long wall.
-20. **Leave the case open and the battery out** until the frame stands on the workshop floor and every outside cable is soldered: [see below](#on-the-frame). Then put the soldering iron away. Tape the battery into the case base with the heat switch touching it, unplugged. Screw the tray over them with three **M2.5 × 14 mm** screws. No wire may be pinched.
+20. **Leave the case open and the battery out** until the frame stands on the workshop floor and every outside cable is soldered: [see below](#on-the-frame). Then put the soldering iron away. Tape the battery into the case base with the heat switch touching it, unplugged. Screw the tray over them with three **M2.5 × 14 mm** screws. No wire may be pinched. If you use the circuit board, now tape over the screw heads and lay it in as described under [Circuit board](#circuit-board).
 21. Check the battery's plus and minus once more with a meter. Plug in the mast, then the panel, then the battery, and close the hood with four M2.5 × 10 mm screws. If the hood does not close easily, shorten the wires with the battery out again. Do not force it.
 
 ### On the frame

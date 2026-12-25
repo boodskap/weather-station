@@ -324,15 +324,11 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/BAT_IN"
-      },
-      {
-        "netclass": "Power",
         "pattern": "BAT_IN"
       },
       {
         "netclass": "Power",
-        "pattern": "/PANEL+"
+        "pattern": "/BAT_IN"
       },
       {
         "netclass": "Power",
@@ -340,7 +336,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/SOLAR"
+        "pattern": "/PANEL+"
       },
       {
         "netclass": "Power",
@@ -348,7 +344,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/BUZZ+"
+        "pattern": "/SOLAR"
       },
       {
         "netclass": "Power",
@@ -356,11 +352,15 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/*_PWR"
+        "pattern": "/BUZZ+"
       },
       {
         "netclass": "Power",
         "pattern": "*_PWR"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/*_PWR"
       }
     ]
   },
