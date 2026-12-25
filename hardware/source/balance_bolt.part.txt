@@ -1,0 +1,14 @@
+partdown 3
+part "Balance bolt" {
+  bought
+  designation "M8 x 30 hexagon bolt, stainless, with locking nut"
+  color "#c4c9cf"
+  material "304 stainless"
+  sketch head_plan on xy { hex = ngon(6, across: 13 mm) }
+  head = extrude(head_plan, 5.3 mm)
+  sketch rod_plan on head.bottom { rod = circle(d: 7.9 mm) }
+  rod = extrude(rod_plan, 30 mm)
+  sketch nut_plan on xy(-28 mm) { nut = ngon(6, across: 13 mm) }
+  nut = extrude(nut_plan, 8 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

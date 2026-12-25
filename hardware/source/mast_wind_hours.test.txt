@@ -1,0 +1,69 @@
+{
+ "title": "Mast, 3 hours",
+ "format": "5.158",
+ "target": 2,
+ "body": "mast",
+ "inputs": [
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.5 * (rotor.xsize * rotor.zsize + 34 mm * mast.high)"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d1lwsgoc2166136261;axis=z;parts=067zc,4,2 34kmh,2,1 4iv5w,4,0 5gjkq,1,0 5rywu,4,1 5uo4o,1,0 8f524,1,0 acm94,1,0 b5uka,1,1 bturf,1,0 cew54,2,0 ct9zi,1,0 cwxdz,1,1 ddtuj,1,0 egr8q,1,0 ek4oh,1,0 f15ex,1,0 fkmr9,2,0 gzcab,2,1 hb9yc,1,0 hesa2,3,0 i603r,1,0 kwoh1,2,1 lg09o,2,1 lrq3q,1,0 mledy,1,0 nigye,1,0 nxde6,1,0 ny4rz,4,0 ojxsz,1,0 oxsf9,1,0 qk9bi,1,0 rvfg0,1,0 skaq5,2,1 stak5,1,0 uojy0,5,0 ymlmy,1,0 yud2a,1,0 zhrar,1,0;067zc:contact=-23,23,-8,-8,8,8 -23,23,-8,-8,8,8 0,135,100.8,130,105.8,135;34kmh:contact=-23,23,-4.6,4.6 -23,23,-4,4 0,135,95.8,100.8;5rywu:contact=-23,23,13.5,20.1 -23,23,-15.1,-8.4 0,135,116.5,119.5;b5uka:contact=-23,23,-23,23 -23,23,-23,23 0,135,106,135;cwxdz:contact=-23,23,-23,23 -23,23,-23,23 0,135,0,0;gzcab:contact=-23,23,-5.9,5.9 -23,23,-5.6,5.6 0,135,135,135;kwoh1:contact=-23,23,-4,4 -23,23,-4,4 0,135,105.8,130;lg09o:contact=-23,23,10.5,12.7 -23,23,-1.1,1.1 0,135,111,125;skaq5:contact=-23,23,-5.9,5.9 -23,23,-5.6,5.6 0,135,94.2,135;cwxdz:material=ASA;0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.5 * (rotor.xsize * rotor.zsize + 34 mm * mast.high) @ rotor.xsize:mm1:161.2582 rotor.zsize:mm1:46.98054 mast.high:mm1:135 @ ((0.5*0.0000012*(50000)^2*1.5*(rotor.xsize*rotor.zsize+34*mast.high))/1000000)=27.3735;b5uka:layout=26600,0,8.4,5.6,129.5,46,46,135;067zc:layout=1020,133.7,130,-24.5,130.9,46,46,135;#=w2zb27",
+  "touches": "0=0;1=0;2=0;3=0;4=1;4:b5uka=0.61;4:067zc=1",
+  "strength": "formed=",
+  "answer": "source=d1lwsgoc2166136261;axis=z;solid=1362375439;strength=2432592847;up=[0,0,1];asked=797042823;seconds=21",
+  "edges": "6j4zg5=x 0~0 -8.07~8.07 middle min0:-6.6 max0:6.6,y 0~0 -8.07~8.07 middle min0:-6.6 max0:6.6,z 130~130 100.92~135 near min1:130 min1:130|inside hole [0,0,-1] from [-6.6,-6.6,106] to [6.6,6.6,130] 0t7z-c520-314-j0bz-j0bz-@i5qz|inside flat [0,0,1] from [-8.07,-8.07,130] to [8.07,8.07,130] 0t7z-lpm3-26-@ejhi"
+ },
+ "partBox": [
+  [-23,-23,0],
+  [23,23,135]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "10800 s",
+ "temperature": "60 °C",
+ "allowances": [
+  {
+   "name": "shaking",
+   "strength": 0.5,
+   "stiffness": 1
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Screw 1",
+   "faces": [
+    "mount_pilots hole [0,0,1] from [-16.05,14.95,0] to [-13.95,17.05,9.5] 0t7z-bkrc-314-5p57-x10l-@pyat"
+   ]
+  },
+  {
+   "name": "Screw 2",
+   "faces": [
+    "mount_pilots hole [0,0,1] from [13.95,14.95,0] to [16.05,17.05,9.5] 0t7z-seke-314-bbxg-ll88-@ow4u"
+   ]
+  },
+  {
+   "name": "Screw 3",
+   "faces": [
+    "mount_pilots hole [0,0,1] from [13.95,-17.05,0] to [16.05,-14.95,9.5] 0t7z-em1k-314-x10l-5p57-@oh9j"
+   ]
+  },
+  {
+   "name": "Screw 4",
+   "faces": [
+    "mount_pilots hole [0,0,1] from [-16.05,-17.05,0] to [-13.95,-14.95,9.5] 0t7z-lbb2-314-ll88-bbxg-@f368"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Storm wind",
+   "faces": [
+    "inside hole [0,0,-1] from [-8.07,-8.07,130] to [8.07,8.07,135] 0t7z-w3rv-97-j0bz-j0bz-@ggx1",
+    "inside hole [0,0,-1] from [-8.07,-8.07,100.92] to [8.07,8.07,106] 0t7z-b0ih-99-j0bz-j0bz-@7wg1"
+   ],
+   "through": [0,0,"130 mm"],
+   "force": ["12.4 N",0,"-0.888 N"]
+  }
+ ]
+}

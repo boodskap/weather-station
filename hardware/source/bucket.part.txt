@@ -1,0 +1,37 @@
+partdown 3
+part "Tipping bucket" {
+  material "PETG"
+  color "#5f9ea8"
+  made by print(walls: 3, infill: 100, layer: 0.16 mm)
+  or made by print(walls: 3, infill: 100, layer: 0.16 mm), material "ASA" (density: 1070 kg/m3)
+
+  // why: these sizes set how much water tips it. 0.2 mm of rain on the 120 mm funnel is 2.26 ml
+  param half = 34 mm in 30..38 mm "Length of each side"
+  param inner = 30 mm in 24..32 mm "Inside width"
+  param divider = 25.5 mm in 20..27 mm "Divider's top above the axle"
+  param axle_d = 2.1 mm in 1.8..2.4 mm "Hole that grips the 2 mm axle"
+  let below = 1.9 mm
+  let floor_t = 1.4 mm
+  let wall = 1.2 mm
+
+  // Side walls, high in the middle and low at the ends where the water leaves
+  sketch side_plan on xz { side = polygon([[-half, -below], [half, -below], [half, 5 mm], [3 mm, divider], [-3 mm, divider], [-half, 5 mm]]) }
+  body = extrude(side_plan, inner + 2 * wall, both: true)
+  // Room for the water, which leaves the floor, the divider and the ridge that holds the axle
+  sketch room_plan on xz {
+    right_room = polygon([[half + 1 mm, floor_t - below], [5 mm, floor_t - below], [0.7 mm, 3.4 mm], [0.7 mm, divider + 1 mm], [half + 1 mm, divider + 1 mm]])
+    left_room = polygon([[-half - 1 mm, floor_t - below], [-5 mm, floor_t - below], [-0.7 mm, 3.4 mm], [-0.7 mm, divider + 1 mm], [-half - 1 mm, divider + 1 mm]])
+  }
+  rooms = cut(room_plan, depth: inner, both: true)
+  // Two pockets for magnets. One works the switch, the other keeps the balance
+  sketch boss_plan on xz { bosses = repeat(rect(7.2 mm, 7.2 mm), at: [[-26 mm, 1.7 mm], [26 mm, 1.7 mm]]) }
+  magnet_bosses = extrude(boss_plan, 3.2 mm, from: 15.8 mm)
+  pockets = hole(magnet_bosses.front, at: [[-26 mm, 1.7 mm], [26 mm, 1.7 mm]], d: 5.2 mm, depth: 3.1 mm)
+  // The axle, a 2 mm steel rod
+  sketch axle_plan on xz { hole = circle(d: axle_d) }
+  axle_hole = cut(axle_plan)
+
+  frame pivot = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame magnet_seats = place(pockets[0].floor, at: [[-26 mm, 1.7 mm], [26 mm, 1.7 mm]])
+  frame print_bed = place(body.bottom, at: [0, 0])
+}

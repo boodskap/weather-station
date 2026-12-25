@@ -1,0 +1,12 @@
+partdown 3
+part "Locking nut" {
+  bought
+  designation "M5 nyloc nut, stainless"
+  color "#c4c9cf"
+  mass 1.2 g
+  param length = 5 mm in 2..10 mm "Height"
+  sketch plan on xy { hex = ngon(6, across: 8 mm) - circle(d: 5 mm) }
+  body = extrude(plan, length)
+  frame foot = place(body.bottom, at: [0, 0])
+  frame head = place(body.top, at: [0, 0])
+}

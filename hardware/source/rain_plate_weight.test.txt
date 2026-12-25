@@ -1,0 +1,77 @@
+{
+ "title": "Rain side's weight, ten years",
+ "format": "5.158",
+ "target": 2,
+ "body": "rain_plate",
+ "inputs": [
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 124 mm * funnel.zsize",
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 82 mm * 51 mm",
+  "rain_plate.apart"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d13fjs7u2166136261;axis=z;parts=067zc,4,0 34kmh,2,0 4iv5w,4,0 5gjkq,1,0 5rywu,4,0 5uo4o,1,0 8f524,1,1 acm94,1,0 b5uka,1,0 cew54,2,1 ct9zi,1,0 cwxdz,1,0 ddtuj,1,0 egr8q,1,1 ek4oh,1,0 f15ex,1,0 fkmr9,2,2 gzcab,2,0 hb9yc,1,0 hesa2,3,0 i5k1j,1,0 i603r,1,0 kwoh1,2,0 lg09o,2,0 lrq3q,1,0 mledy,1,0 nigye,1,0 nxde6,1,0 ny4rz,4,4 ojxsz,1,0 oxsf9,1,0 qk9bi,1,0 rvfg0,1,0 skaq5,2,0 stak5,1,0 uojy0,5,0 ymlmy,1,1 yud2a,1,0 zhrar,1,0;8f524:contact=-62,62,-62,62 -166.9,62,-62,62 0,10,10,10;cew54:contact=-62,62,-29,29 -166.9,62,-78,-20 0,10,0,0;egr8q:contact=-62,62,-62,21.5 -166.9,62,-70.5,-27.5 0,10,0,10;fkmr9:contact=-62,62,-22.8,17.2,-17.2,22.8 -166.9,62,-2.8,-2.8,2.8,2.8 0,10,6.7,6.7,10,10;ny4rz:contact=-62,62,-24.8,-24.8,19.2,19.2,-19.2,-19.2,24.8,24.8 -166.9,62,-136.8,-136.8,-116.8,-116.8,-131.2,-131.2,-111.2,-111.2 0,10,0,0,0,0,8,8,8,8;ymlmy:contact=-62,62,-41,41 -166.9,62,-165,-83 0,10,0,0;egr8q:material=Mild steel pipe;0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 124 mm * funnel.zsize @ funnel.zsize:mm1:143.5 @ ((0.5*0.0000012*(50000)^2*1.2*124*funnel.zsize)/1000000)=32.0292;0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 82 mm * 51 mm @  @ ((0.5*0.0000012*(50000)^2*1.2*82*51)/1000000)=7.5276;rain_plate.apart @ rain_plate.apart:mm1:124 @ rain_plate.apart=124;8f524:layout=15400,0,0,0,27,124,228.9,10;hb9yc:layout=17800,0,0,0,85.8,124,228.9,10;ymlmy:layout=6720,0,0,-124,-13.5,124,228.9,10;ny4rz:layout=1170,24.2,0,-124,-18.2,124,228.9,10;#=1xi18te",
+  "touches": "0=0.84;0:egr8q=0.81;1=0.69;1:egr8q=0.61;2=0.68;2:egr8q=0.61;3=0.84;3:egr8q=0.81;4=0.25;4:8f524=0.25;5=1;5:ymlmy=0.43;5:ny4rz=1",
+  "strength": "formed=",
+  "answer": "source=d13fjs7u2166136261;axis=z;solid=3716723234;strength=3864652567;up=[0,0,1];asked=566147536;seconds=22",
+  "edges": "7w32h7=none;133n4rv=none"
+ },
+ "partBox": [
+  [-61.99,-167,0],
+  [62,62,10]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "315576000 s",
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Bolt 1",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [-23.2,-30.2,0] to [-18.8,-25.8,7.9] 0t7z-bkrc-314-bbrj-dz50-@zm8n"
+   ]
+  },
+  {
+   "name": "Bolt 2",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [18.8,-30.2,0] to [23.2,-25.8,7.9] 0t7z-seke-314-31mm-jocr-@2vuo"
+   ]
+  },
+  {
+   "name": "Bolt 3",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [18.8,-72.2,0] to [23.2,-67.8,7.9] 0t7z-em1k-314-dz50-bbrj-@na6t"
+   ]
+  },
+  {
+   "name": "Bolt 4",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [-23.2,-72.2,0] to [-18.8,-67.8,7.9] 0t7z-lbb2-314-jocr-31mm-@llni"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Rain unit",
+   "faces": [
+    "rain_mount hole [0,0,-1] from [-16.4,14.6,5] to [-13.6,17.4,10] 0t7z-uky2-314-bbxg-5p57-@m14k",
+    "rain_mount hole [0,0,-1] from [13.6,14.6,5] to [16.4,17.4,10] 0t7z-vgla-314-5p57-bbxg-@c5zv",
+    "rain_mount hole [0,0,-1] from [13.6,-17.4,5] to [16.4,-14.6,10] 0t7z-s3sa-314-ll88-x10l-@6bea",
+    "rain_mount hole [0,0,-1] from [-16.4,-17.4,5] to [-13.6,-14.6,10] 0t7z-f0ke-314-x10l-ll88-@e761"
+   ],
+   "through": [0,0,"85 mm"],
+   "force": [0,0,"-7 N"]
+  },
+  {
+   "name": "Air shield",
+   "faces": [
+    "shield_screws hole [0,0,-1] from [-23.7,-135.7,0] to [-20.3,-132.3,3] 0t7z-lbb2-277-ynwt-o302-@foi4",
+    "shield_screws hole [0,0,-1] from [20.3,-135.7,0] to [23.7,-132.3,3] 0t7z-em1k-277-fgs6-vqt5-@2kur",
+    "shield_screws hole [0,0,-1] from [20.3,-115.7,0] to [23.7,-112.3,3] 0t7z-seke-277-o302-ynwt-@y26i",
+    "shield_screws hole [0,0,-1] from [-23.7,-115.7,0] to [-20.3,-112.3,3] 0t7z-bkrc-277-vqt5-fgs6-@0xy9"
+   ],
+   "through": [0,"-124 mm","-25 mm"],
+   "force": [0,0,"-4 N"]
+  }
+ ]
+}

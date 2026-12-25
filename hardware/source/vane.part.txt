@@ -1,0 +1,40 @@
+partdown 3
+part "Wind vane" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#e07a3f"
+  made by print(walls: 4, infill: 100)
+  param tail = 112 mm in 90..125 mm "Middle to the end of the tail"
+  param nose = 64 mm in 45..75 mm "Middle to the balance bolt"
+  param fin_h = 60 mm in 45..70 mm "Height of the fin"
+  let top = 18 mm
+  let skirt = -19 mm
+
+  // Hub on the bolt, with a skirt that keeps rain out of the bearings. z = 0 is the top of the mast
+  sketch hub_plan on xy(skirt) { disc = circle(r: 21 mm) }
+  hub = extrude(hub_plan, top - skirt)
+  // Beam from the nose to the tail, upright like all of it, so that it prints without supports
+  sketch beam_plan on xz { side = polygon([[-tail, top], [nose, top], [nose, top - 9 mm], [18 mm, -10 mm], [-18 mm, -14 mm], [-tail + 40 mm, top - 22 mm], [-tail, top - 14 mm]]) }
+  beam = extrude(beam_plan, 7 mm, from: -3.5 mm)
+  // Tail fin: the wind pushes it until the nose points at the wind
+  sketch fin_plan on xz { fin = polygon([[-tail, top], [-tail + 78 mm, top], [-tail + 78 mm, top - 24 mm], [-tail + 30 mm, top - fin_h], [-tail, top - fin_h]], corner: [0, 0, 0, 8 mm, 8 mm]) }
+  fin = extrude(fin_plan, 4 mm, from: -2 mm)
+  // Rib down the middle of the fin, so that a gust can't bend it at the beam
+  sketch rib_plan on xz { rib = polygon([[-tail + 10 mm, top - 8 mm], [-tail + 46 mm, top - 8 mm], [-tail + 24 mm, top - fin_h + 8 mm], [-tail + 14 mm, top - fin_h + 8 mm]]) }
+  rib = extrude(rib_plan, 8 mm, from: -4 mm)
+  // Head for one M8 x 30 bolt that balances the tail
+  sketch boss_plan on xy(top - 20 mm) { boss = circle(d: 17 mm, center: [nose, 0]) }
+  boss = extrude(boss_plan, 20 mm)
+
+  // Room for the neck of the mast, with 2.5 mm of air all round
+  sketch room_plan on xy(6.3 mm) { room = circle(r: 17 mm) }
+  room = cut(room_plan, depth: 26.3 mm)
+  bore = hole(hub.top, at: [0, 0], d: 5.3 mm)
+  balance_bolt = hole(hub.top, at: [nose, 0], d: 8.4 mm)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame washer_top = place(origin: [0, 0, top], z: [0, 0, 1])
+  frame washer_under = place(origin: [0, 0, 6.3 mm], z: [0, 0, -1])
+  frame balance = place(origin: [nose, 0, top], z: [0, 0, 1])
+  frame balance_under = place(origin: [nose, 0, top - 20 mm], z: [0, 0, -1])
+  frame print_bed = place(hub.top, at: [12 mm, 0])
+}

@@ -1,0 +1,14 @@
+partdown 3
+part "Shield screw" {
+  bought
+  designation "Stainless pan head screw M3 x 50 mm, with locking nut"
+  material "304 stainless"
+  color "#b9bec4"
+  param length = 50 mm in 40..70 mm "Length"
+  sketch head_plan on xy { head = circle(d: 5.6 mm) }
+  head = extrude(head_plan, 2.4 mm)
+  sketch shank_plan on xy { shank = circle(d: 3 mm) }
+  shank = extrude(shank_plan, length, down: true)
+  // Points away from the plate that the head presses on
+  frame under_head = place(origin: [0, 0, 0], z: [0, 0, -1])
+}

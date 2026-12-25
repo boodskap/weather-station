@@ -1,0 +1,72 @@
+{
+ "title": "Wind plate, 3 hours",
+ "format": "5.158",
+ "target": 2,
+ "body": "wind_plate",
+ "inputs": [
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.5 * (rotor.xsize * rotor.zsize + 34 mm * mast.high)",
+  "mast.high"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dlpjw702166136261;axis=z;parts=067zc,4,0 34kmh,2,0 4iv5w,4,0 5gjkq,1,0 5rywu,4,0 5uo4o,1,0 8f524,1,0 acm94,1,0 b5uka,1,0 bturf,1,0 cew54,2,1 ct9zi,1,0 ddtuj,1,0 egr8q,1,1 ek4oh,1,0 f15ex,1,0 fkmr9,2,0 gzcab,2,0 hb9yc,1,0 hesa2,3,0 i5k1j,1,1 i603r,1,0 kwoh1,2,0 lg09o,2,0 lrq3q,1,0 mledy,1,0 nigye,1,0 nxde6,1,0 ny4rz,4,0 ojxsz,1,1 oxsf9,1,0 qk9bi,1,0 rvfg0,1,0 skaq5,2,0 stak5,1,0 uojy0,5,0 ymlmy,1,0 yud2a,1,0 zhrar,1,0;cew54:contact=-29,29,-29,29 -147,36,-78,-20 0,12,0,0;egr8q:contact=-29,29,-21.4,29 -147,36,-70.5,-27.5 0,12,0,12;i5k1j:contact=-29,29,-23,23 -147,36,-23,23 0,12,12,12;ojxsz:contact=-29,29,-23,23 -147,36,-147,-73 0,12,12,12;egr8q:material=Mild steel pipe;0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.5 * (rotor.xsize * rotor.zsize + 34 mm * mast.high) @ rotor.xsize:mm1:161.2582 rotor.zsize:mm1:46.98054 mast.high:mm1:135 @ ((0.5*0.0000012*(50000)^2*1.5*(rotor.xsize*rotor.zsize+34*mast.high))/1000000)=27.3735;mast.high @ mast.high:mm1:135 @ mast.high=135;i5k1j:layout=6210,0,0,0,79.5,58,183,12;b5uka:layout=26600,0,8.4,5.6,141.5,58,183,12;#=gxjf0u",
+  "touches": "0=0.54;0:egr8q=0.47;1=0.77;1:egr8q=0.74;2=0.77;2:egr8q=0.74;3=0.53;3:egr8q=0.48;4=0",
+  "strength": "formed=",
+  "answer": "source=dlpjw702166136261;axis=z;solid=591890603;strength=2432592847;up=[0,0,1];asked=260185593;seconds=17",
+  "edges": "1wqucry=none"
+ },
+ "partBox": [
+  [-29,-147,0],
+  [29,36,12]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "10800 s",
+ "temperature": "60 °C",
+ "allowances": [
+  {
+   "name": "shaking",
+   "strength": 0.5,
+   "stiffness": 1
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Bolt 1",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [-23.2,-30.2,0] to [-18.8,-25.8,9.9] 0t7z-bkrc-314-dz50-bbrj-@zm8n"
+   ]
+  },
+  {
+   "name": "Bolt 2",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [18.8,-30.2,0] to [23.2,-25.8,9.9] 0t7z-seke-314-jocr-31mm-@2vuo"
+   ]
+  },
+  {
+   "name": "Bolt 3",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [18.8,-72.2,0] to [23.2,-67.8,9.9] 0t7z-em1k-314-bbrj-dz50-@na6t"
+   ]
+  },
+  {
+   "name": "Bolt 4",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [-23.2,-72.2,0] to [-18.8,-67.8,9.9] 0t7z-lbb2-314-31mm-jocr-@llni"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Storm wind",
+   "faces": [
+    "mast_mount hole [0,0,-1] from [-16.4,14.6,7] to [-13.6,17.4,12] 0t7z-uky2-314-bbxg-5p57-@n05v",
+    "mast_mount hole [0,0,-1] from [13.6,14.6,7] to [16.4,17.4,12] 0t7z-vgla-314-5p57-bbxg-@03t8",
+    "mast_mount hole [0,0,-1] from [13.6,-17.4,7] to [16.4,-14.6,12] 0t7z-s3sa-314-ll88-x10l-@ld9d",
+    "mast_mount hole [0,0,-1] from [-16.4,-17.4,7] to [-13.6,-14.6,12] 0t7z-f0ke-314-x10l-ll88-@ihhm"
+   ],
+   "through": [0,0,"119 mm"],
+   "force": [0,"12.4 N","-0.888 N"]
+  }
+ ]
+}

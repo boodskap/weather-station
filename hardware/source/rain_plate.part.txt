@@ -1,0 +1,51 @@
+partdown 3
+part "Rain plate" {
+  use ring = part("shield_ring.part")
+  material "ASA" (density: 1070 kg/m3)
+  color "#c9c4b6"
+  made by print(walls: 6, infill: 100)
+  param thick = 10 mm in 8..14 mm "Thickness"
+  // why: the air shield has to clear the pole socket
+  param apart = 124 mm in 120..130 mm "Funnel to air shield"
+
+  // One plate under the rain unit, with a round roof for the air shield at the other end
+  sketch plan on xy {
+    rain_end = circle(d: 124 mm)
+    socket_pad = rect(58 mm, 100 mm, center: [0, -60 mm], corner: 8 mm)
+    shield_roof = circle(d: 86 mm, center: [0, -apart])
+    outline = round(rain_end + socket_pad + shield_roof, 4 mm)
+  }
+  plate = extrude(plan, thick)
+  // Open under the drains, and under the two stop screws so they can be set from below
+  sketch window_plan on plate.top {
+    right_window = rect(22 mm, 34 mm, center: [36 mm, 0], corner: 3 mm) + slot(from: [20 mm, 0], to: [30 mm, 0], width: 9 mm)
+    left_window = rect(22 mm, 34 mm, center: [-36 mm, 0], corner: 3 mm) + slot(from: [-20 mm, 0], to: [-30 mm, 0], width: 9 mm)
+  }
+  windows = cut(window_plan)
+  // Standard mount for the rain unit, M2.5 x 10 from below
+  rain_mount = hole(plate.bottom, at: [[-15 mm, 16 mm], [15 mm, 16 mm], [15 mm, -16 mm], [-15 mm, -16 mm]], d: 2.8 mm, counterbore_d: 5.8 mm, counterbore_depth: thick - 5 mm)
+  // The rain switch's cable
+  cable_down = hole(plate.top, at: [25 mm, -42 mm], d: 6 mm)
+  // Four M3 screws of the air shield end in locking nuts on top
+  let shield_spots = [[-22 mm, -apart - 10 mm], [22 mm, -apart - 10 mm], [22 mm, -apart + 10 mm], [-22 mm, -apart + 10 mm]]
+  shield_screws = hole(plate.top, at: shield_spots, d: 3.4 mm)
+  // why: 3 mm of plastic is left under each nut, so that a 50 mm screw reaches through it
+  sketch nut_plan on plate.top { nuts = repeat(ngon(6, across: 5.8 mm), at: shield_spots) }
+  nut_seats = cut(nut_plan, depth: thick - 3 mm)
+  // The air sensor's cable comes up here, and goes down again beside the pole socket
+  cable_up = hole(plate.top, at: [0, -apart], d: 7 mm)
+  // Four M4 countersunk bolts for the pole socket, flush under the rain unit
+  socket_bolts = hole(plate.top, at: [[-21 mm, -28 mm], [21 mm, -28 mm], [21 mm, -70 mm], [-21 mm, -70 mm]], d: 4.4 mm, countersink_d: 8.6 mm)
+  // Slots for cable ties, and two eyes for the wire rope
+  sketch tie_plan on plate.top { ties = repeat(rect(2.4 mm, 4.5 mm), at: [[8 mm, -80 mm], [15 mm, -80 mm]]) }
+  cable_tie = cut(tie_plan)
+  rope_eyes = hole(plate.top, at: [[-10 mm, -84 mm], [-20 mm, -84 mm]], d: 5 mm)
+  // Under the rain unit: the wire rope goes up through the window and out over the edge, so it holds this end too
+  sketch rope_plan on plate.top { rope_way = rect(20 mm, 3.5 mm, center: [54 mm, 6 mm]) }
+  rope_groove = cut(rope_plan, depth: 3 mm)
+
+  frame rain_seat = place(plate.top, at: [0, 0])
+  frame shield_seat = place(origin: [0, -apart, 0], z: [0, 0, 1])
+  frame socket_seat = place(plate.bottom, at: [0, 49 mm])
+  frame print_bed = place(plate.bottom, at: [0, 80 mm])
+}

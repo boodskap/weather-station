@@ -1,0 +1,64 @@
+{
+ "title": "Vane mast, 3 hours",
+ "format": "5.158",
+ "target": 2,
+ "body": "vane_mast",
+ "inputs": [
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * (1.5 * 6500 mm2 + 1.2 * 34 mm * vane_mast.high)",
+  "vane_mast.high"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d3btzam2166136261;axis=z;parts=067zc,4,2 34kmh,2,1 4iv5w,4,0 5gjkq,1,0 5rywu,4,1 5uo4o,1,1 8f524,1,0 acm94,1,0 b5uka,1,0 bturf,1,0 cew54,2,0 cwxdz,1,0 ddtuj,1,0 egr8q,1,1 ek4oh,1,0 f15ex,1,0 fkmr9,2,0 gzcab,2,1 hb9yc,1,0 hesa2,3,0 i5k1j,1,0 i603r,1,0 kwoh1,2,1 lg09o,2,0 lrq3q,1,0 mledy,1,0 nigye,1,0 nxde6,1,0 ny4rz,4,0 ojxsz,1,0 oxsf9,1,1 qk9bi,1,1 rvfg0,1,0 skaq5,2,1 stak5,1,0 uojy0,5,0 ymlmy,1,0 yud2a,1,0 zhrar,1,1;067zc:contact=-20.7,20.8,-8,-8,8,8 -20.8,20.8,-8,-8,8,8 0,140,105.8,135,110.8,140;34kmh:contact=-20.7,20.8,-4.6,4.6 -20.8,20.8,-4,4 0,140,100.8,105.8;5rywu:contact=-20.7,20.8,-1.5,1.5 -20.8,20.8,-2.5,2.5 0,140,93.2,98.2;5uo4o:contact=-20.7,20.8,-20.7,20.8 -20.8,20.8,-20.8,20.8 0,140,98,140;egr8q:contact=-20.7,20.8,-20.7,20.8 -20.8,20.8,-20.8,20.8 0,140,0,47;gzcab:contact=-20.7,20.8,-5.8,5.8 -20.8,20.8,-6,6 0,140,140,140;kwoh1:contact=-20.7,20.8,-4,4 -20.8,20.8,-4,4 0,140,110.8,135;oxsf9:contact=-20.7,20.8,-6.5,6.5 -20.8,20.8,-6.5,6.5 0,140,92.2,105.2;qk9bi:contact=-20.7,20.8,-9,9 -20.8,20.8,-6.8,6.8 0,140,69.9,72.4;skaq5:contact=-20.7,20.8,-5.8,5.8 -20.8,20.8,-6,6 0,140,99.2,140;zhrar:contact=-20.7,20.8,-16.8,16.8 -20.8,20.8,-16.8,16.8 0,140,47,69.9;egr8q:material=Mild steel pipe;0.5 * 1.2 kg/m3 * (50 m/s)^2 * (1.5 * 6500 mm2 + 1.2 * 34 mm * vane_mast.high) @ vane_mast.high:mm1:140 @ ((0.5*0.0000012*(50000)^2*(1.5*6500+1.2*34*vane_mast.high))/1000000)=23.193;vane_mast.high @ vane_mast.high:mm1:140 @ vane_mast.high=140;067zc:layout=1020,133.7,-130,24.5,109.9,41.5,41.6,140;5uo4o:layout=11100,0,-9.9,-17.1,128,41.5,41.6,140;#=fcyojz",
+  "touches": "0=1;0:egr8q=1;1=1;1:egr8q=1;2=1;2:067zc=1;2:5uo4o=1",
+  "strength": "formed=",
+  "answer": "source=d3btzam2166136261;axis=z;solid=529955998;strength=2432592847;up=[0,0,1];asked=2849668358;seconds=10",
+  "edges": "8nf68m=z 0~12 0~50 near min:0 min0:17.75|cross_bolt hole [0,1,0] from [-2.25,17.05,17.75] to [2.25,20.78,22.25] 0t7z-o4ff-236-gusp-@k2cz;1219ub8=z 35~47 0~50 near max:50 max0:22.25|cross_bolt hole [0,1,0] from [-2.25,17.05,17.75] to [2.25,20.78,22.25] 0t7z-o4ff-236-gusp-@k2cz;c2ajv5=x 0~0 -8.07~8.07 middle min0:-6.6 max0:6.6,y 0~0 -8.07~8.07 middle min0:-6.6 max0:6.6,z 135~135 105.92~140 near min1:135 min1:135|inside hole [0,0,-1] from [-6.6,-6.6,111] to [6.6,6.6,135] 0t7z-u48q-314-j0bz-j0bz-@ggx1|inside flat [0,0,1] from [-8.07,-8.07,135] to [8.07,8.07,135] 0t7z-lpm3-26-@3lpk"
+ },
+ "partBox": [
+  [-20.8,-20.8,0],
+  [20.8,20.8,140]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "10800 s",
+ "temperature": "60 °C",
+ "allowances": [
+  {
+   "name": "shaking",
+   "strength": 0.5,
+   "stiffness": 1
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Pipe, mouth",
+   "faces": [
+    "inside hole [0,0,-1] from [-17.2,-17.2,0] to [17.2,17.2,50] 0t7z-k4dz-312-j0bz-j0bz-@wpdz"
+   ],
+   "between": {
+    "z": [0,"12 mm"]
+   }
+  },
+  {
+   "name": "Pipe, end",
+   "faces": [
+    "inside hole [0,0,-1] from [-17.2,-17.2,0] to [17.2,17.2,50] 0t7z-k4dz-312-j0bz-j0bz-@wpdz"
+   ],
+   "between": {
+    "z": ["35 mm","47 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Wind",
+   "faces": [
+    "inside hole [0,0,-1] from [-8.07,-8.07,135] to [8.07,8.07,140] 0t7z-fevf-97-j0bz-j0bz-@x0q7",
+    "inside hole [0,0,-1] from [-8.07,-8.07,105.92] to [8.07,8.07,111] 0t7z-9cwt-99-j0bz-j0bz-@i5qz"
+   ],
+   "through": [0,0,"135 mm"],
+   "force": ["10.7 N",0,"-0.888 N"]
+  }
+ ]
+}

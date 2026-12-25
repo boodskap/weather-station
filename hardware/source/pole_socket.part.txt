@@ -1,0 +1,33 @@
+partdown 3
+part "Pole socket" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#c9c4b6"
+  made by print(walls: 6, infill: 100)
+  param pipe = 34.4 mm in 26..42 mm "Hole for the pipe"
+  param deep = 50 mm in 40..80 mm "Depth of the hole"
+  let wall = 3.6 mm
+  let outer = pipe + 2 * wall
+
+  // Flange under the carrier plate. In use it is on top
+  sketch flange_plan on xy { flange = rect(58 mm, 58 mm, corner: 8 mm) }
+  // why: 6 mm tore at the bolts in the storm test
+  flange = extrude(flange_plan, 10 mm)
+  // Socket for a 1 inch pipe, with a slope that carries the bending
+  sketch tube_plan on flange.top { tube = circle(d: outer) }
+  tube_wall = extrude(tube_plan, deep)
+  root = fillet(edges(flange.top, tube_wall, concave), 4 mm)
+  sketch bore_plan on tube_wall.top { bore = circle(d: pipe) }
+  bore = cut(bore_plan, depth: deep)
+  lead_in = chamfer(edges(bore.walls, tube_wall.top), 1 mm)
+  // why: the nuts sit clear of the slope, because seats cut into it made the weakest spot
+  plate_bolts = hole(flange.bottom, at: grid(center: [0, 0], count: [2, 2], step: [42 mm, 42 mm]), d: 4.4 mm)
+  // One M4 bolt right through the pipe stops it from turning or lifting off
+  sketch cross_plan on xz { bolt = circle(d: 4.5 mm, center: [0, 35 mm]) }
+  cross_bolt = cut(cross_plan)
+  // Room for the switch's cable
+  sketch notch_plan on flange.bottom { notch = slot(from: [27.6 mm, 7 mm], to: [36 mm, 7 mm], width: 8 mm) + slot(from: [27.6 mm, -7 mm], to: [36 mm, -7 mm], width: 8 mm) }
+  notch = cut(notch_plan, depth: 10 mm)
+  frame seat = place(flange.bottom, at: [0, 0], x: [1, 0, 0])
+  frame pipe_end = place(bore.floor, at: [0, 0])
+  frame print_bed = place(flange.bottom, at: [0, 0])
+}

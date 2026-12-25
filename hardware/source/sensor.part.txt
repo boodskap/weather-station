@@ -1,0 +1,15 @@
+partdown 3
+part "Temperature and humidity sensor" {
+  bought
+  designation "GY-SHT31-D board, Sensirion SHT31"
+  mass 1 g
+  color "#6a3f8f"
+  // rough: outline from a seller's page. The pillar suits any small board, so the size may differ
+  param x = 12 mm in 8..20 mm "Length"
+  param y = 10 mm in 8..16 mm "Width"
+  sketch plan on xy { outline = rect(x, y) }
+  board = extrude(plan, 1.6 mm)
+  sketch chip_plan on board.top { chip = rect(2.5 mm, 2.5 mm) }
+  chip = extrude(chip_plan, 0.9 mm)
+  frame foot = place(board.bottom, at: [0, 0])
+}

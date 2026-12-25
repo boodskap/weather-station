@@ -1,0 +1,62 @@
+{
+ "title": "Case pushed outward, 10 kg",
+ "format": "5.158",
+ "target": 2,
+ "body": "wind_plate",
+ "inputs": [],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dlpjw702166136261;axis=z;parts=067zc,4,0 34kmh,2,0 4iv5w,4,0 5gjkq,1,0 5rywu,4,0 5uo4o,1,0 8f524,1,0 acm94,1,0 b5uka,1,0 bturf,1,0 cew54,2,1 ct9zi,1,0 ddtuj,1,0 egr8q,1,1 ek4oh,1,0 f15ex,1,0 fkmr9,2,0 gzcab,2,0 hb9yc,1,0 hesa2,3,0 i5k1j,1,1 i603r,1,0 kwoh1,2,0 lg09o,2,0 lrq3q,1,0 mledy,1,0 nigye,1,0 nxde6,1,0 ny4rz,4,0 ojxsz,1,1 oxsf9,1,0 qk9bi,1,0 rvfg0,1,0 skaq5,2,0 stak5,1,0 uojy0,5,0 ymlmy,1,0 yud2a,1,0 zhrar,1,0;cew54:contact=-29,29,-29,29 -147,36,-78,-20 0,12,0,0;egr8q:contact=-29,29,-21.4,29 -147,36,-70.5,-27.5 0,12,0,12;i5k1j:contact=-29,29,-23,23 -147,36,-23,23 0,12,12,12;ojxsz:contact=-29,29,-23,23 -147,36,-147,-73 0,12,12,12;egr8q:material=Mild steel pipe;#=1eqpaox",
+  "touches": "0=0.54;0:egr8q=0.47;1=0.77;1:egr8q=0.74;2=0.77;2:egr8q=0.74;3=0.53;3:egr8q=0.48;4=0",
+  "strength": "formed=",
+  "answer": "source=dlpjw702166136261;axis=z;solid=591890603;strength=3414762628;up=[0,0,1];asked=4117840789;seconds=19",
+  "edges": "1q29x4n=none"
+ },
+ "partBox": [
+  [-29,-147,0],
+  [29,36,12]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Bolt 1",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [-23.2,-30.2,0] to [-18.8,-25.8,9.9] 0t7z-bkrc-314-dz50-bbrj-@zm8n"
+   ]
+  },
+  {
+   "name": "Bolt 2",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [18.8,-30.2,0] to [23.2,-25.8,9.9] 0t7z-seke-314-jocr-31mm-@2vuo"
+   ]
+  },
+  {
+   "name": "Bolt 3",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [18.8,-72.2,0] to [23.2,-67.8,9.9] 0t7z-em1k-314-bbrj-dz50-@na6t"
+   ]
+  },
+  {
+   "name": "Bolt 4",
+   "faces": [
+    "socket_bolts hole [0,0,1] from [-23.2,-72.2,0] to [-18.8,-67.8,9.9] 0t7z-lbb2-314-31mm-jocr-@llni"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Push on the case",
+   "faces": [
+    "case_mount hole [0,0,-1] from [-17.4,-96.4,7] to [-14.6,-93.6,12] 0t7z-uky2-314-pbeo-7jl1-@10jj",
+    "case_mount hole [0,0,-1] from [14.6,-96.4,7] to [17.4,-93.6,12] 0t7z-vgla-314-h0qz-h41e-@75vs",
+    "case_mount hole [0,0,-1] from [-17.4,-126.4,7] to [-14.6,-123.6,12] 0t7z-f0ke-314-7jl1-pbeo-@zvom",
+    "case_mount hole [0,0,-1] from [14.6,-126.4,7] to [17.4,-123.6,12] 0t7z-s3sa-314-h41e-h0qz-@epp9"
+   ],
+   "through": [0,"-110 mm","53 mm"],
+   "force": [0,"-100 N",0]
+  }
+ ]
+}

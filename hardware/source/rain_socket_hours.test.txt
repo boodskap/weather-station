@@ -1,0 +1,67 @@
+{
+ "title": "Rain socket, 3 hours",
+ "format": "5.158",
+ "target": 2,
+ "body": "rain_socket",
+ "inputs": [
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 124 mm * funnel.zsize",
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 82 mm * 51 mm",
+  "rain_plate.apart"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d1lwsgoc2166136261;axis=z;parts=067zc,4,0 34kmh,2,0 4iv5w,4,0 5gjkq,1,0 5rywu,4,0 5uo4o,1,0 8f524,1,0 acm94,1,0 b5uka,1,0 bturf,1,1 cew54,1,0 ct9zi,1,0 cwxdz,1,0 ddtuj,1,0 egr8q,1,1 ek4oh,1,0 f15ex,1,0 fkmr9,2,0 gzcab,2,0 hb9yc,1,0 hesa2,3,0 i5k1j,1,0 i603r,1,0 kwoh1,2,0 lg09o,2,0 lrq3q,1,0 mledy,1,0 nigye,1,0 nxde6,1,0 ny4rz,4,0 ojxsz,1,0 oxsf9,1,0 qk9bi,1,0 rvfg0,1,0 skaq5,2,0 stak5,1,0 uojy0,5,0 ymlmy,1,0 yud2a,1,0 zhrar,1,0;bturf:contact=-29,29,-29,29 -29,29,-29,29 0,60,0,0;egr8q:contact=-29,29,-29,21.5 -29,29,-21.5,21.5 0,60,0,60;egr8q:material=Mild steel pipe;0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 124 mm * funnel.zsize @ funnel.zsize:mm1:143.5 @ ((0.5*0.0000012*(50000)^2*1.2*124*funnel.zsize)/1000000)=32.0292;0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.2 * 82 mm * 51 mm @  @ ((0.5*0.0000012*(50000)^2*1.2*82*51)/1000000)=7.5276;rain_plate.apart @ rain_plate.apart:mm1:124 @ rain_plate.apart=124;egr8q:layout=293000,0,-259.9,0,180,58,58,60;bturf:layout=28400,0,0,3.5,-5,58,58,60;hb9yc:layout=17800,0,0,-49,-85.8,58,58,60;#=1nmcndk",
+  "touches": "0=1;0:egr8q=1;1=1;1:egr8q=1;2=0.65;2:egr8q=0.6",
+  "strength": "formed=",
+  "answer": "source=d1lwsgoc2166136261;axis=z;solid=1948962715;strength=2432592847;up=[0,0,-1];asked=2552127129;seconds=13",
+  "edges": "1rg5orz=z 48~59 10~59 near max:59 max0:37.24|cross_bolt hole [0,1,0] from [-2.24,-20.8,32.76] to [2.24,-17.05,37.24] 0t7z-m3x4-253-hmgi-@k2cz;1o1fwrw=z 10~22 10~59 near min:10 min0:32.76|cross_bolt hole [0,1,0] from [-2.24,-20.8,32.76] to [2.24,-17.05,37.24] 0t7z-m3x4-253-hmgi-@k2cz;1bl38r3=x 0~0 -23.2~23.2 median min0:-17.2 max:23.2,y 0~0 -23.2~23.2 median min0:-17.2 max:23.2,z -85~-85 0~10 near min:0 min:0|bore hole [0,0,-1] from [-17.2,-17.2,10] to [17.2,17.2,59] 0t7z-lpm3-312-@jxgg"
+ },
+ "partBox": [
+  [-29,-29,0],
+  [29,29,60]
+ ],
+ "partUp": [0,0,-1],
+ "down": [0,0,1],
+ "loadDuration": "10800 s",
+ "temperature": "60 °C",
+ "allowances": [
+  {
+   "name": "shaking",
+   "strength": 0.5,
+   "stiffness": 1
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Pipe, mouth",
+   "faces": [
+    "bore hole [0,0,-1] from [-17.2,-17.2,10] to [17.2,17.2,59] 0t7z-lpm3-312-@jxgg"
+   ],
+   "between": {
+    "z": ["48 mm","59 mm"]
+   }
+  },
+  {
+   "name": "Pipe, end",
+   "faces": [
+    "bore hole [0,0,-1] from [-17.2,-17.2,10] to [17.2,17.2,59] 0t7z-lpm3-312-@jxgg"
+   ],
+   "between": {
+    "z": ["10 mm","22 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Wind",
+   "faces": [
+    "plate_bolts hole [0,0,1] from [18.8,18.8,0] to [23.2,23.2,10] 0t7z-seke-314-bl0k-v0s6-@dykr",
+    "plate_bolts hole [0,0,1] from [18.8,-23.2,0] to [23.2,-18.8,10] 0t7z-em1k-314-bpnb-jnlr-@lpx5",
+    "plate_bolts hole [0,0,1] from [-23.2,18.8,0] to [-18.8,23.2,10] 0t7z-bkrc-314-jnlr-bpnb-@mllw",
+    "plate_bolts hole [0,0,1] from [-23.2,-23.2,0] to [-18.8,-18.8,10] 0t7z-lbb2-314-v0s6-bl0k-@e3vm"
+   ],
+   "through": [0,0,"-85 mm"],
+   "force": ["18.2 N",0,0]
+  }
+ ]
+}

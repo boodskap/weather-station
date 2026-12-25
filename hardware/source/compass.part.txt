@@ -1,0 +1,13 @@
+partdown 3
+part "Magnetic angle sensor" {
+  bought
+  designation "GY-271 compass board, 3.3 V"
+  color "#2f5fa8"
+  mass 1 g
+  // rough: outline from sellers' pictures. Boards differ
+  sketch plan on xy { outline = rect(18 mm, 13.5 mm) }
+  board = extrude(plan, 1.6 mm)
+  sketch chip_plan on board.top { chip = rect(3 mm, 3 mm) }
+  chip = extrude(chip_plan, 0.9 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

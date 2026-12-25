@@ -1,0 +1,13 @@
+partdown 3
+part "Stop screw" {
+  bought
+  designation "ISO 7045 M3 x 20 pan head, stainless"
+  material "304 stainless"
+  color "#c4c9cf"
+  param length = 20 mm in 16..25 mm "Length"
+  sketch head_plan on xy { disc = circle(d: 5.6 mm) }
+  head = extrude(head_plan, 2.4 mm, down: true)
+  sketch shank_plan on xy { disc = circle(d: 2.6 mm) }
+  shank = extrude(shank_plan, length)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

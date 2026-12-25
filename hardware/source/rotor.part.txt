@@ -1,0 +1,63 @@
+partdown 3
+part "Three-cup rotor" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#e07a3f"
+  made by print(walls: 4, infill: 100)
+
+  // why: a longer arm and a larger cup start in less wind. Changing either one changes wind_mm_per_turn, and the storm tests need a rerun
+  param arm = 68 mm in 60..80 mm "Middle to cup centre"
+  param cup_r = 24 mm in 20..28 mm "Cup radius"
+  // why: 5 mm less broke at the bolt in the storm test
+  let top = 18 mm
+  // why: a flat of 1 mm on each cup stands on the print bed
+  let cup_z = top - cup_r + 1 mm
+  let skirt = -19 mm
+
+  // Hub on the bolt, with a skirt that keeps rain out of the bearings. z = 0 is the top of the mast
+  sketch hub_plan on xy(skirt) { disc = circle(r: 24 mm) }
+  hub = extrude(hub_plan, top - skirt)
+
+  // Three upright fins. They stand on the bed, so they need no supports
+  sketch arm_plan on xz { fin = polygon([[14 mm, top], [arm + 13 mm, top], [arm + 13 mm, top - 5 mm], [arm - 11 mm, top - 5 mm], [arm - 4 mm, cup_z - 23 mm], [14 mm, -18 mm]]) }
+  // why: 9 mm thick and carried on over the cup, because a 7 mm one tore from the cup in the storm test
+  arm_a = extrude(arm_plan, 9 mm, from: -6 mm)
+  arms = spin(arm_a, count: 3, about: z)
+  // Ring over the middle of the cups. It is meant to keep hold of an arm or a cup that cracks, and to share its load
+  sketch ring_plan on xy(top - 10 mm) { ring = circle(r: arm + 4 mm) - circle(r: arm - 4 mm) }
+
+  // why: cones print without supports, which round cups would need. A longer cone has less drag on its back, so the rotor starts more easily
+  let cup_l = 32 mm
+  sketch cup_plan on xy(cup_z) { half = polygon([[arm, -6 mm], [arm + cup_r, -6 mm], [arm + cup_r, 0], [arm + 3 mm, cup_l - 3 mm], [arm, cup_l - 3 mm]]) }
+  cup_a = revolve(cup_plan, axis: y, at: arm)
+  cups = spin(cup_a, count: 3, about: z)
+  // why: a slope from the arm to the back of the cup, because the cup tore from the arm in that corner in the storm test
+  sketch gusset_plan on xy(cup_z - 18 mm) { slope = polygon([[30 mm, 2 mm], [56 mm, 17 mm], [60 mm, 17 mm], [60 mm, 2 mm]]) }
+  gusset_a = extrude(gusset_plan, top - (cup_z - 18 mm))
+  gussets = spin(gusset_a, count: 3, about: z)
+  // Hollow of the cups, open against the way they turn
+  let wall_y = 4.5 mm
+  sketch hollow_plan on xy(cup_z) { half = polygon([[arm, -8 mm], [arm + cup_r - 2.8 mm, -8 mm], [arm + cup_r - 2.8 mm, 2.8 mm * (cup_l - 3 mm) / (cup_r - 3 mm) - wall_y], [arm + 3 mm, cup_l - 3 mm - wall_y], [arm, cup_l - 3 mm - wall_y]]) }
+  hollow_a = cut(hollow_plan, axis: y, at: arm)
+  hollows = spin(hollow_a, count: 3, about: z)
+  safety_ring = extrude(ring_plan, 10 mm)
+  // why: open arms catch less wind, so that they can't hold the rotor still against the pull of the cups
+  sketch window_plan on xz { window = circle(r: 7 mm, center: [34 mm, 1 mm]) }
+  window_a = cut(window_plan, depth: 20 mm, both: true)
+  windows = spin(window_a, count: 3, about: z)
+  // Flat side for the print bed
+  bed_flat = cut(above: xy(top))
+
+  // Room for the neck of the mast, with 2.5 mm of air all round
+  sketch room_plan on xy(6.3 mm) { room = circle(r: 17 mm) }
+  room = cut(room_plan, depth: 26.3 mm)
+  // M5 bolt
+  bore = hole(hub.top, at: [0, 0], d: 5.3 mm)
+  // One magnet between two fins, glued in. It closes the switch once in every turn
+  magnet_pocket = hole(hub.bottom, at: [10.25 mm, 17.75 mm], d: 5.2 mm, depth: 3.5 mm)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame washer_top = place(origin: [0, 0, top], z: [0, 0, 1])
+  frame washer_under = place(origin: [0, 0, 6.3 mm], z: [0, 0, -1])
+  frame magnet_seat = place(magnet_pocket.floor, at: [10.25 mm, 17.75 mm])
+  frame print_bed = place(hub.top, at: [0, 0])
+}

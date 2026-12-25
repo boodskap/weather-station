@@ -1,0 +1,25 @@
+partdown 3
+part "Leaf guard" {
+  material "PETG"
+  color "#5f9ea8"
+  made by print(walls: 4, infill: 100)
+  or made by print(walls: 4, infill: 100), material "ASA" (density: 1070 kg/m3)
+  param d = 21.4 mm in 20.8..21.8 mm "Diameter in the funnel's seat"
+  let top = 17.5 mm
+
+  // Cap that stands in the funnel's seat
+  sketch plan on xy { disc = circle(d: d) }
+  cap = extrude(plan, top)
+  lead_in = chamfer(edges(cap.bottom, cap.sides), 0.6 mm)
+  round_top = chamfer(edges(cap.top, cap.sides), 0.8 mm)
+  sketch room_plan on cap.bottom { disc = circle(d: d - 3.2 mm) }
+  room = cut(room_plan, depth: top - 2 mm)
+  // Water goes in here, leaves stay out
+  sketch slot_plan on xy(15.5 mm) { slots = spin(rect(3 mm, 2 mm, center: [d / 2 - 0.5 mm, 0]), count: 14) }
+  slots = cut(slot_plan, depth: 7.1 mm)
+  // Three thin ribs that grip the seat. Scrape them if it is too tight
+  sketch rib_plan on xy(1 mm) { ribs = spin(circle(d: 1.2 mm, center: [d / 2 - 0.25 mm, 0]), count: 3) }
+  grip_ribs = extrude(rib_plan, 6 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(cap.top, at: [0, 0])
+}

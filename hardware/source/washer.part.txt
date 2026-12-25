@@ -1,0 +1,15 @@
+partdown 3
+part "Wide washer" {
+  bought
+  designation "M5 wide washer, 15 mm, stainless"
+  color "#c4c9cf"
+  mass 1.4 g
+  param d = 15 mm in 1..60 mm "Diameter"
+  param bore = 5.3 mm in 1..50 mm "Hole"
+  param length = 1.2 mm in 0.5..400 mm "Length"
+  sketch plan on xy { disc = circle(d: d) - circle(d: bore) }
+  body = extrude(plan, length)
+  frame foot = place(body.bottom, at: [0, 0])
+  frame head = place(body.top, at: [0, 0])
+  frame middle = place(origin: [0, 0, length / 2], z: [0, 0, 1])
+}

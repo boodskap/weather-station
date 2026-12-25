@@ -1,0 +1,44 @@
+partdown 3
+part "Shield cap with sensor holder" {
+  use ring = part("shield_ring.part")
+  material "ASA" (density: 1070 kg/m3)
+  color "#f4f2ec"
+  made by print(walls: 3, infill: 100)
+  or made by print(walls: 3, infill: 100), material "PETG"
+
+  param hang = 27 mm in 20..32 mm "How far the sensor holder hangs down"
+  param holder_w = 13 mm in 10..18 mm "Sensor holder width"
+  param holder_t = 3 mm in 2.4..4 mm "Sensor holder thickness"
+  param cable_d = 6 mm in 4..8 mm "Cable hole diameter"
+  let flat_r = ring.flat_d / 2
+  let slant = ring.skin * sqrt(2)
+
+  // Same outline as a ring, but closed on top against rain and warmth from the case
+  sketch section on xz {
+    outline = polygon([[0, 0], [flat_r, 0], [flat_r + ring.skirt, -ring.skirt], [flat_r + ring.skirt - slant, -ring.skirt], [flat_r + ring.plate_t - slant, -ring.plate_t], [0, -ring.plate_t]])
+  }
+  louvre = revolve(section, axis: y)
+  sketch post_plan on xy(-ring.pitch) { posts = repeat(circle(d: ring.boss_d), at: ring.screws) }
+  posts = extrude(post_plan, ring.pitch - 1 mm)
+
+  // Tongue that carries the sensor board in the middle of the moving air
+  sketch holder_plan on xy(-hang) { tongue = rect(holder_w, holder_t, center: [0, 7 mm + holder_t / 2]) }
+  holder = extrude(holder_plan, hang - 1 mm)
+  // Notches for two thin cable ties around the board
+  sketch notch_plan on xz(-7 mm - holder_t / 2) {
+    notches = repeat(rect(2.4 mm, 2.6 mm), at: [[-holder_w / 2, 4 mm - hang], [holder_w / 2, 4 mm - hang], [-holder_w / 2, 13 mm - hang], [holder_w / 2, 13 mm - hang]])
+  }
+  notches = cut(notch_plan, depth: holder_t + 1 mm, both: true)
+
+  cable = hole(louvre.top, at: [0, 0], d: cable_d)
+  screw_holes = hole(louvre.top, at: ring.screws, d: 3.4 mm)
+  // The safety cord goes through here, so that it also holds this part
+  sketch cord_plan on xy { cords = repeat(circle(d: ring.cord_d), at: ring.cords) }
+  cord_holes = cut(cord_plan, depth: 20 mm)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame next = place(origin: [0, 0, -ring.pitch], z: [0, 0, 1])
+  // On the tongue's front, above the lower tie
+  frame board = place(origin: [0, 7 mm, 8.5 mm - hang], z: [0, -1, 0], x: [1, 0, 0])
+  frame print_bed = place(louvre.top, at: [15 mm, 0])
+}

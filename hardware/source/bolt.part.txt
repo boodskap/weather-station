@@ -1,0 +1,14 @@
+partdown 3
+part "Shaft bolt" {
+  bought
+  designation "M5 x 60 hexagon bolt, thread to the head (DIN 933), A2 stainless"
+  color "#c4c9cf"
+  mass 10 g
+  param length = 60 mm in 40..80 mm "Length"
+  sketch head_plan on xy { hex = ngon(6, across: 8 mm) }
+  head = extrude(head_plan, 3.5 mm)
+  // rough: drawn without its thread
+  sketch rod_plan on head.bottom { rod = circle(d: 4.9 mm) }
+  rod = extrude(rod_plan, length)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

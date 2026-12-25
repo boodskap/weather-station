@@ -1,0 +1,610 @@
+{
+ "model": "model.json",
+ "out": ".",
+ "looks": {
+  "rotor": "orange",
+  "vane": "orange",
+  "tray": "teal",
+  "bearing_spacer": "teal",
+  "vane_spacer": "teal",
+  "wind_plate": "grey",
+  "rain_plate": "grey",
+  "radio": "xiao_radio",
+  "battery": "lipo",
+  "panel": "solar_panel",
+  "heat_switch": "cream",
+  "bucket": "teal",
+  "leaf_guard": "teal",
+  "compass_tray": "teal",
+  "magnet_holder": "cream",
+  "compass": "board",
+  "air_sensor": "board",
+  "pipes": "steel",
+  "upper": "steel",
+  "lower": "steel",
+  "vane_upper": "steel",
+  "vane_lower": "steel",
+  "bolt": "metal",
+  "washer_*": "metal",
+  "hub_nut": "metal",
+  "lock_nut": "metal",
+  "vane_bolt": "metal",
+  "vane_washer_*": "metal",
+  "vane_hub_nut": "metal",
+  "vane_lock_nut": "metal",
+  "balance_bolt": "metal",
+  "axle": "metal",
+  "stop_*": "metal",
+  "shield_screws": "metal",
+  "magnet": "red",
+  "vane_magnet": "red",
+  "rain_magnets": "red",
+  "reed": "green",
+  "rain_reed": "green"
+ },
+ "cutaway": {
+  "hide": [
+   "shield_screws"
+  ],
+  "view": [
+   0.62,
+   -1,
+   0.42
+  ],
+  "plane": {
+   "axis": "x",
+   "at": 260,
+   "remove": "+"
+  },
+  "cut": [
+   "funnel",
+   "leaf_guard",
+   "rain_base",
+   "bucket",
+   "rain_plate",
+   "rain_socket",
+   "cap",
+   "ring_*",
+   "bottom"
+  ],
+  "labels": {
+   "rotor": [
+    "Three-cup rotor",
+    "wind speed",
+    "l"
+   ],
+   "panel": [
+    "Solar panel",
+    "faces the midday sun",
+    "l"
+   ],
+   "hood": [
+    "Solar case",
+    "radio, battery, air pressure",
+    "l"
+   ],
+   "wind_socket": [
+    "Pole socket",
+    "bolted through the pipe",
+    "l"
+   ],
+   "vane": [
+    "Wind vane",
+    "wind direction",
+    "r"
+   ],
+   "vane_mast": [
+    "Vane mast",
+    "compass chip inside",
+    "l"
+   ],
+   "funnel": [
+    "Funnel",
+    "120 mm across",
+    "r"
+   ],
+   "bucket": [
+    "Tipping bucket",
+    "about 0.2 mm of rain a tip",
+    "r"
+   ],
+   "rain_plate": [
+    "Rain plate",
+    "10 mm thick",
+    "r"
+   ],
+   "ring_b": [
+    "Air shield",
+    "temperature and humidity",
+    "r"
+   ],
+   "pipes": [
+    "Pipe frame",
+    "1 inch steel, drawn short",
+    "l"
+   ]
+  }
+ },
+ "exploded": {
+  "view": [
+   0.12,
+   -1,
+   0.42
+  ],
+  "gap": 9,
+  "shift": {
+   "panel": [
+    -150,
+    61,
+    0
+   ],
+   "shade": [
+    -150,
+    61,
+    0
+   ],
+   "spacers": [
+    -150,
+    61,
+    0
+   ],
+   "wire_sleeve": [
+    -150,
+    61,
+    0
+   ],
+   "hood": [
+    -150,
+    61,
+    0
+   ],
+   "radio": [
+    -150,
+    61,
+    0
+   ],
+   "tray": [
+    -150,
+    61,
+    0
+   ],
+   "battery": [
+    -150,
+    61,
+    0
+   ],
+   "heat_switch": [
+    -150,
+    61,
+    0
+   ],
+   "base": [
+    -150,
+    61,
+    0
+   ],
+   "bolt": [
+    15,
+    -49,
+    0
+   ],
+   "rotor": [
+    15,
+    -49,
+    0
+   ],
+   "magnet": [
+    35,
+    -49,
+    0
+   ],
+   "mast": [
+    15,
+    -49,
+    0
+   ],
+   "reed": [
+    60,
+    -49,
+    0
+   ],
+   "wind_plate": [
+    15,
+    -49,
+    0
+   ],
+   "wind_socket": [
+    15,
+    -49,
+    0
+   ],
+   "vane_bolt": [
+    -60,
+    0,
+    0
+   ],
+   "vane": [
+    -60,
+    0,
+    0
+   ],
+   "balance_bolt": [
+    -60,
+    0,
+    0
+   ],
+   "vane_upper": [
+    -60,
+    0,
+    0
+   ],
+   "vane_spacer": [
+    -60,
+    0,
+    0
+   ],
+   "vane_lower": [
+    -60,
+    0,
+    0
+   ],
+   "vane_lock_nut": [
+    -60,
+    0,
+    0
+   ],
+   "magnet_holder": [
+    -60,
+    0,
+    0
+   ],
+   "vane_magnet": [
+    -35,
+    0,
+    0
+   ],
+   "vane_mast": [
+    -60,
+    0,
+    0
+   ],
+   "compass": [
+    -60,
+    0,
+    0
+   ],
+   "compass_tray": [
+    -60,
+    0,
+    0
+   ],
+   "leaf_guard": [
+    -120,
+    -49,
+    0
+   ],
+   "funnel": [
+    -120,
+    -49,
+    0
+   ],
+   "bucket": [
+    -120,
+    -49,
+    0
+   ],
+   "axle": [
+    -120,
+    -49,
+    0
+   ],
+   "rain_magnets": [
+    -120,
+    -49,
+    0
+   ],
+   "rain_reed": [
+    -100,
+    -49,
+    0
+   ],
+   "rain_base": [
+    -120,
+    -49,
+    0
+   ],
+   "stop_a": [
+    -120,
+    -49,
+    0
+   ],
+   "stop_b": [
+    -120,
+    -49,
+    0
+   ],
+   "rain_plate": [
+    -120,
+    -49,
+    0
+   ],
+   "rain_socket": [
+    -120,
+    -49,
+    0
+   ],
+   "cap": [
+    10,
+    75,
+    0
+   ],
+   "air_sensor": [
+    10,
+    75,
+    0
+   ],
+   "ring_a": [
+    10,
+    75,
+    0
+   ],
+   "ring_b": [
+    10,
+    75,
+    0
+   ],
+   "ring_c": [
+    10,
+    75,
+    0
+   ],
+   "bottom": [
+    10,
+    75,
+    0
+   ],
+   "shield_screws": [
+    10,
+    75,
+    0
+   ]
+  },
+  "hide": [
+   "pipes",
+   "upper",
+   "lower",
+   "bearing_spacer",
+   "washer_*",
+   "hub_nut",
+   "lock_nut",
+   "vane_washer_*",
+   "vane_hub_nut"
+  ],
+  "rows": [
+   [
+    "bolt",
+    "vane_bolt"
+   ],
+   [
+    "rotor",
+    "vane",
+    "balance_bolt",
+    "panel"
+   ],
+   [
+    "vane_upper",
+    "magnet",
+    "shade"
+   ],
+   [
+    "vane_spacer",
+    "spacers",
+    "wire_sleeve"
+   ],
+   [
+    "vane_lower"
+   ],
+   [
+    "vane_lock_nut",
+    "leaf_guard"
+   ],
+   [
+    "magnet_holder",
+    "vane_magnet"
+   ],
+   [
+    "mast",
+    "reed",
+    "vane_mast",
+    "funnel",
+    "hood"
+   ],
+   [
+    "radio",
+    "compass",
+    "bucket",
+    "axle",
+    "rain_magnets",
+    "rain_reed",
+    "cap"
+   ],
+   [
+    "tray",
+    "compass_tray",
+    "rain_base",
+    "air_sensor"
+   ],
+   [
+    "battery",
+    "heat_switch",
+    "ring_a",
+    "stop_a",
+    "stop_b"
+   ],
+   [
+    "base",
+    "ring_b",
+    "wind_plate",
+    "rain_plate"
+   ],
+   [
+    "ring_c",
+    "wind_socket",
+    "rain_socket"
+   ],
+   [
+    "bottom"
+   ],
+   [
+    "shield_screws"
+   ]
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "5 V, 60 mA",
+    "l"
+   ],
+   "shade": [
+    "Sunshade, spacers",
+    "printed",
+    "l"
+   ],
+   "hood": [
+    "Hood",
+    "printed, new taller one",
+    "l"
+   ],
+   "radio": [
+    "XIAO + LoRa radio",
+    "Wio-SX1262, 865 MHz",
+    "l"
+   ],
+   "tray": [
+    "Tray",
+    "printed",
+    "l"
+   ],
+   "battery": [
+    "LiPo battery",
+    "500 mAh, protected",
+    "l"
+   ],
+   "heat_switch": [
+    "Heat switch",
+    "KSD9700, 40 \u00b0C, N/C",
+    "l"
+   ],
+   "base": [
+    "Case base",
+    "printed",
+    "l"
+   ],
+   "rotor": [
+    "Three-cup rotor",
+    "printed solid",
+    "l"
+   ],
+   "mast": [
+    "Wind mast",
+    "printed solid",
+    "l"
+   ],
+   "wind_plate": [
+    "Wind plate",
+    "printed solid",
+    "l"
+   ],
+   "wind_socket": [
+    "Two pole sockets",
+    "printed solid",
+    "l"
+   ],
+   "vane_bolt": [
+    "M5 \u00d7 60 mm bolts",
+    "one here, one in the rotor",
+    "r"
+   ],
+   "vane": [
+    "Wind vane",
+    "printed solid",
+    "r"
+   ],
+   "balance_bolt": [
+    "M8 \u00d7 30 mm bolt",
+    "balances the tail",
+    "r"
+   ],
+   "vane_upper": [
+    "Ball bearings 625ZZ",
+    "two in each mast",
+    "r"
+   ],
+   "vane_magnet": [
+    "Magnet",
+    "5 \u00d7 3 mm, on its edge",
+    "r"
+   ],
+   "vane_mast": [
+    "Vane mast",
+    "printed solid",
+    "r"
+   ],
+   "compass": [
+    "Compass board",
+    "GY-271",
+    "r"
+   ],
+   "compass_tray": [
+    "Compass tray",
+    "printed",
+    "r"
+   ],
+   "leaf_guard": [
+    "Leaf guard",
+    "printed",
+    "r"
+   ],
+   "funnel": [
+    "Funnel",
+    "printed",
+    "r"
+   ],
+   "bucket": [
+    "Tipping bucket",
+    "printed, with two magnets",
+    "r"
+   ],
+   "rain_base": [
+    "Rain base",
+    "printed",
+    "r"
+   ],
+   "rain_plate": [
+    "Rain plate",
+    "printed solid",
+    "r"
+   ],
+   "cap": [
+    "Shield cap",
+    "printed",
+    "r"
+   ],
+   "air_sensor": [
+    "Air sensor",
+    "SHT31 or SHT4x board",
+    "r"
+   ],
+   "ring_b": [
+    "Three shield rings",
+    "printed, white",
+    "r"
+   ],
+   "bottom": [
+    "Shield bottom",
+    "printed",
+    "r"
+   ]
+  }
+ }
+}

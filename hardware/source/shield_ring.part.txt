@@ -1,0 +1,42 @@
+partdown 3
+part "Shield ring" {
+  // One louvre of the radiation shield. The cap and the bottom plate read their sizes from here
+  material "ASA" (density: 1070 kg/m3)
+  color "#f4f2ec"
+  made by print(walls: 3, infill: 100)
+  or made by print(walls: 3, infill: 100), material "PETG"
+
+  param pitch = 10 mm in 9..14 mm "Height of one ring in the stack"
+  param flat_d = 60 mm in 58..70 mm "Diameter of the flat top"
+  param skirt = 11 mm in 10..15 mm "How far the skirt reaches down and out"
+  param open_d = 36 mm in 24..38 mm "Room for the sensor"
+  param plate_t = 2 mm in 1.6..3 mm "Thickness of the flat top"
+  param skin = 2 mm in 1.6..3 mm "Thickness of the skirt"
+  param boss_d = 8 mm in 7..9 mm "Screw post diameter"
+  // Four M3 screws hold the whole stack, 44 x 20 mm apart
+  param cord_d = 3.4 mm in 2.4..4 mm "Safety cord hole diameter"
+  // The safety cord goes down through all five plates, outside the sensor's room
+  let cords = [[-37 mm, 0], [37 mm, 0]]
+  let screws = [[-22 mm, -10 mm], [22 mm, -10 mm], [22 mm, 10 mm], [-22 mm, 10 mm]]
+  let flat_r = flat_d / 2
+  let slant = skin * sqrt(2)
+
+  // Flat top, with the skirt sloping down and out at 45 degrees
+  sketch section on xz {
+    outline = polygon([[0, 0], [flat_r, 0], [flat_r + skirt, -skirt], [flat_r + skirt - slant, -skirt], [flat_r + plate_t - slant, -plate_t], [0, -plate_t]])
+  }
+  louvre = revolve(section, axis: y)
+  // Posts that keep the rings apart
+  sketch post_plan on xy(-pitch) { posts = repeat(circle(d: boss_d), at: screws) }
+  posts = extrude(post_plan, pitch - 1 mm)
+  // The room for the sensor goes right through the stack
+  room = hole(louvre.top, at: [0, 0], d: open_d)
+  screw_holes = hole(louvre.top, at: screws, d: 3.4 mm)
+  sketch cord_plan on xy { cords = repeat(circle(d: cord_d), at: cords) }
+  cord_holes = cut(cord_plan, depth: 20 mm)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame next = place(origin: [0, 0, -pitch], z: [0, 0, 1])
+  // Upside down, so that nothing needs supports
+  frame print_bed = place(louvre.top, at: [25 mm, 0])
+}

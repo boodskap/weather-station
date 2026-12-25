@@ -1,0 +1,21 @@
+partdown 3
+part "Magnet holder" {
+  material "PETG"
+  color "#5f9ea8"
+  made by print(walls: 4, infill: 100, layer: 0.12 mm)
+  or made by print(walls: 4, infill: 100), material "ASA" (density: 1070 kg/m3)
+  // Cap that is glued over the locking nut and the end of the shaft bolt, and turns with the vane
+  sketch plan on xy { disc = circle(d: 13 mm) }
+  body = extrude(plan, 13 mm)
+  sketch nut_plan on body.top { nut = ngon(6, across: 8.3 mm) }
+  nut_seat = cut(nut_plan, depth: 4.6 mm)
+  sketch bolt_plan on body.top { bolt = circle(d: 5.8 mm) }
+  bolt_end = cut(bolt_plan, depth: 6 mm)
+  // The magnet lies on its side, so that its field turns with the vane
+  frame side = place(origin: [6.5 mm, 0, 3.5 mm], z: [1, 0, 0])
+  sketch magnet_plan on side { magnet = circle(d: 5.2 mm) }
+  magnet_seat = cut(magnet_plan, depth: 8 mm)
+  frame head = place(origin: [0, 0, 8.6 mm], z: [0, 0, 1])
+  frame magnet_floor = place(origin: [-1.5 mm, 0, 3.5 mm], z: [1, 0, 0])
+  frame print_bed = place(body.bottom, at: [0, 5 mm])
+}

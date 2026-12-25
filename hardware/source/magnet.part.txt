@@ -1,0 +1,13 @@
+partdown 3
+part "Magnet" {
+  bought
+  designation "Neodymium disc magnet, 5 x 3 mm"
+  color "#c4c9cf"
+  mass 0.44 g
+  param d = 5 mm in 1..60 mm "Diameter"
+  param length = 3 mm in 1..400 mm "Length"
+  sketch plan on xy { disc = circle(d: d) }
+  body = extrude(plan, length)
+  frame foot = place(body.bottom, at: [0, 0])
+  frame middle = place(origin: [0, 0, length / 2], z: [0, 0, 1])
+}

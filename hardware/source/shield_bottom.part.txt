@@ -1,0 +1,33 @@
+partdown 3
+part "Shield bottom" {
+  use ring = part("shield_ring.part")
+  material "ASA" (density: 1070 kg/m3)
+  color "#f4f2ec"
+  made by print(walls: 3, infill: 100)
+  or made by print(walls: 3, infill: 100), material "PETG"
+  let flat_r = ring.flat_d / 2
+  let slant = ring.skin * sqrt(2)
+
+  // Closes the stack against sunlight that a floor throws back up
+  sketch section on xz {
+    outline = polygon([[0, 0], [flat_r, 0], [flat_r + ring.skirt, -ring.skirt], [flat_r + ring.skirt - slant, -ring.skirt], [flat_r + ring.plate_t - slant, -ring.plate_t], [0, -ring.plate_t]])
+  }
+  louvre = revolve(section, axis: y)
+  // Bar that carries the cord's pull from the skirt to the screws.
+  // why: without it the skirt broke at the cord holes in the test
+  sketch bar_plan on xz {
+    bar = polygon([[-flat_r - 0.5 mm, -1.5 mm], [flat_r + 0.5 mm, -1.5 mm], [flat_r + 9.5 mm, -10.5 mm], [-flat_r - 9.5 mm, -10.5 mm]])
+  }
+  bar = extrude(bar_plan, 10 mm, both: true)
+  // Lets out dew, and a little air. Too small for a wasp
+  drains = hole(louvre.top, at: ring(center: [0, 0], d: 22 mm, count: 8), d: 3 mm)
+  middle_drain = hole(louvre.top, at: [0, 0], d: 3 mm)
+  screw_holes = hole(louvre.top, at: ring.screws, d: 3.4 mm)
+  // The safety cord goes through here, so that it also holds this part
+  sketch cord_plan on xy { cords = repeat(circle(d: ring.cord_d), at: ring.cords) }
+  cord_holes = cut(cord_plan, depth: 20 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  // The four screw heads press here, inside the skirt
+  frame heads = place(louvre.bottom.near([0, 15 mm, -ring.plate_t]), at: [[-22 mm, 10 mm], [22 mm, 10 mm], [22 mm, -10 mm], [-22 mm, -10 mm]])
+  frame print_bed = place(louvre.top, at: [15 mm, 0])
+}

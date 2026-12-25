@@ -1,0 +1,15 @@
+partdown 3
+part "Ball bearing" {
+  bought
+  designation "Ball bearing 625ZZ, 5 x 16 x 5 mm"
+  color "#aeb4ba"
+  mass 4.8 g
+  param d = 16 mm in 1..60 mm "Diameter"
+  param bore = 5 mm in 1..50 mm "Hole"
+  param length = 5 mm in 0.5..400 mm "Length"
+  sketch plan on xy { disc = circle(d: d) - circle(d: bore) }
+  body = extrude(plan, length)
+  frame foot = place(body.bottom, at: [0, 0])
+  frame head = place(body.top, at: [0, 0])
+  frame middle = place(origin: [0, 0, length / 2], z: [0, 0, 1])
+}

@@ -1,0 +1,42 @@
+partdown 3
+part "Funnel" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#ece9e1"
+  made by print(walls: 4, infill: 100)
+  or made by print(walls: 4, infill: 100), material "PETG"
+
+  // why: the catch area sets the millimetres per tip. Change the setting in the program with it
+  param mouth = 120 mm in 100..160 mm "Inside diameter at the rim"
+  param rim_h = 18 mm in 12..40 mm "Upright rim above the slope"
+  let r = mouth / 2
+  let wall = 2 mm
+  let low = 4 mm
+  let spout_z = 58 mm
+  let well_z = 72.5 mm
+  let slope_z = well_z + 8 mm
+  let slope_top = slope_z + r - 11 mm
+  let rim_z = slope_top + rim_h
+  // An upright distance that makes the sloped wall 2 mm thick
+  let lean = wall * sqrt(2)
+
+  // Rim, slope, seat of the leaf guard, spout and skirt in one. The rim's inner edge is its highest
+  sketch section on xz {
+    half = polygon([
+      [r, low], [r + wall, low], [r + wall, rim_z - 1.2 mm], [r + 0.8 mm, rim_z], [r, rim_z],
+      [r, slope_top], [11 mm, slope_z], [11 mm, well_z], [2.5 mm, well_z - 8.5 mm], [2.5 mm, spout_z],
+      [4.1 mm, spout_z], [4.1 mm, well_z - 6.9 mm - lean + 0.8 mm], [13 mm, well_z + 2 mm - lean + 0.8 mm], [13 mm, slope_z + 2 mm - lean], [r, slope_top - lean]
+    ])
+  }
+  shell_body = revolve(section, axis: y)
+  // Three M2.5 screws into the base
+  frame skirt_a = place(origin: [0, r + wall, 9 mm], z: [0, 1, 0])
+  frame skirt_b = place(origin: [-(r + wall) * sin(120 deg), (r + wall) * cos(120 deg), 9 mm], z: [-sin(120 deg), cos(120 deg), 0])
+  frame skirt_c = place(origin: [(r + wall) * sin(120 deg), (r + wall) * cos(120 deg), 9 mm], z: [sin(120 deg), cos(120 deg), 0])
+  screw_a = hole(skirt_a, at: [0, 0], d: 2.8 mm, depth: 6 mm)
+  screw_b = hole(skirt_b, at: [0, 0], d: 2.8 mm, depth: 6 mm)
+  screw_c = hole(skirt_c, at: [0, 0], d: 2.8 mm, depth: 6 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame guard_seat = place(origin: [0, 0, 71.7 mm], z: [0, 0, 1])
+  frame print_bed = place(origin: [0, 0, rim_z], z: [0, 0, 1])
+}

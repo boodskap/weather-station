@@ -1,0 +1,38 @@
+partdown 3
+part "Vane mast" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#ece9e1"
+  made by print(walls: 6, infill: 100)
+
+  param high = 140 mm in 130..160 mm "Height"
+  param bearing_d = 16.15 mm in 15.9..16.5 mm "Seat for the 16 mm bearings"
+  param pipe = 34.4 mm in 26..42 mm "Hole for the pipe"
+  let apart = 24 mm
+  let neck = 14.5 mm
+  let outer = pipe / 2 + 3.6 mm
+
+  // Socket for a 1 inch pipe below, bearings above. The neck is under the vane's skirt
+  sketch mast_plan on xz { half = polygon([[0, 0], [outer, 0], [outer, 58 mm], [16.8 mm, 74 mm], [16.8 mm, high - 40 mm], [neck, high - 27 mm], [neck, high], [0, high]]) }
+  mast = revolve(mast_plan, axis: y)
+  // why: each bearing sits against a shoulder, one from above and one from below, so that the vane can neither drop nor lift out
+  sketch inside_plan on xz { half = polygon([[0, -1 mm], [pipe / 2, -1 mm], [pipe / 2, 50 mm], [13 mm, 50 mm + pipe / 2 - 13 mm], [13 mm, high - 39 mm], [bearing_d / 2, high - 39 mm + 13 mm - bearing_d / 2], [bearing_d / 2, high - 5 mm - apart], [6.6 mm, high - 5 mm - apart], [6.6 mm, high - 5 mm], [bearing_d / 2, high - 5 mm], [bearing_d / 2, high + 1 mm], [0, high + 1 mm]]) }
+  inside = cut(inside_plan, axis: y)
+  // One M4 bolt right through the pipe stops it from turning or lifting off
+  sketch cross_plan on xz { bolt = circle(d: 4.5 mm, center: [0, 20 mm]) }
+  cross_bolt = cut(cross_plan)
+  // The compass sensor's cable leaves on the south side
+  frame cable_side = place(origin: [0, -outer, 60 mm], z: [0, -1, 0])
+  sketch cable_plan on cable_side { way = circle(d: 5.5 mm) }
+  cable_way = cut(cable_plan, depth: 12 mm)
+  // Groove that has to point north
+  frame north_side = place(origin: [0, outer, 24 mm], z: [0, 1, 0], x: [1, 0, 0])
+  sketch north_plan on north_side { mark = rect(2 mm, 40 mm) }
+  north_mark = cut(north_plan, depth: 0.8 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame head = place(origin: [0, 0, high], z: [0, 0, 1])
+  frame upper_bearing = place(origin: [0, 0, high - 5 mm], z: [0, 0, 1])
+  frame lower_bearing = place(origin: [0, 0, high - 10.2 mm - apart], z: [0, 0, 1])
+  frame pipe_end = place(origin: [0, 0, 47 mm], z: [0, 0, 1])
+  frame print_bed = place(mast.bottom, at: [0, 19 mm])
+}

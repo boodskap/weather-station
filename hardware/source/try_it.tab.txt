@@ -1,0 +1,77 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.158",
+ "physics": 8,
+ "result": "simulated",
+ "about": "Change the wind: the cups spin and the vane faces it. Rough speeds, pole drawn short.",
+ "place": "garden",
+ "camera": {
+  "from": [
+   "-35 deg",
+   "15 deg"
+  ],
+  "at": [
+   0,
+   0,
+   "120 mm"
+  ],
+  "span": "1000 mm"
+ },
+ "air": {
+  "breeze": {
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "gusts": 0.1
+  }
+ },
+ "scenes": [
+  {
+   "title": "Wind turns",
+   "duration": "12 s",
+   "expect": [],
+   "inputs": [],
+   "steps": [
+    {
+     "t": "0.5 s",
+     "for": "1 s",
+     "blow": "breeze",
+     "velocity": [
+      "8 m/s",
+      0,
+      0
+     ],
+     "button": "West wind"
+    },
+    {
+     "t": "6 s",
+     "for": "1 s",
+     "blow": "breeze",
+     "velocity": [
+      0,
+      "8 m/s",
+      0
+     ],
+     "button": "South wind"
+    }
+   ]
+  }
+ ],
+ "design": {
+  "fixed": true
+ },
+ "joints": {
+  "spin": {
+   "friction": "0.3 N*mm"
+  },
+  "turn": {
+   "friction": "0.3 N*mm"
+  },
+  "tip": {
+   "friction": "0.02 N*mm"
+  }
+ }
+}

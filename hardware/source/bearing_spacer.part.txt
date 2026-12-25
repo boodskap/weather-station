@@ -1,0 +1,13 @@
+partdown 3
+part "Bearing spacer" {
+  material "PETG"
+  color "#5f9ea8"
+  made by print(walls: 4, infill: 100, layer: 0.12 mm)
+  or made by print(walls: 4, infill: 100, layer: 0.12 mm), material "ASA" (density: 1070 kg/m3)
+  // why: 0.2 mm longer than the space between the shoulders, so the nut cannot squeeze the bearings
+  param length = 24.2 mm in 23.8..24.8 mm "Length"
+  sketch plan on xy { ring = circle(d: 8 mm) - circle(d: 5.3 mm) }
+  body = extrude(plan, length)
+  frame foot = place(body.bottom, at: [0, 0])
+  frame print_bed = place(body.bottom, at: [3.3 mm, 0])
+}

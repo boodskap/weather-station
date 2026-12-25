@@ -1,0 +1,42 @@
+partdown 3
+part "Mast with bearing seats" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#ece9e1"
+  made by print(walls: 6, infill: 100)
+
+  // why: lifts the cups about 50 mm clear of the solar panel, out of the air that it disturbs
+  param high = 135 mm in 110..160 mm "Height"
+  param bearing_d = 16.15 mm in 15.9..16.5 mm "Seat for the 16 mm bearings"
+  let apart = 24 mm
+  let neck = 14.5 mm
+
+  // Foot with the standard four screws
+  sketch foot_plan on xy { outline = rect(46 mm, 46 mm, corner: 8 mm) }
+  // why: the plastic above the screws tore in the storm test at 8 mm
+  foot = extrude(foot_plan, 13 mm)
+  // Hollow mast. The neck is under the rotor's skirt
+  sketch mast_plan on xz { half = polygon([[0, 0], [18.5 mm, 0], [18.5 mm, 13 mm], [16.8 mm, 30 mm], [16.8 mm, high - 40 mm], [neck, high - 27 mm], [neck, high], [0, high]]) }
+  mast = revolve(mast_plan, axis: y)
+  foot_edge = chamfer(edges(foot.top, foot.sides), 1.5 mm)
+
+  // why: each bearing sits against a shoulder, one from above and one from below, so that the rotor can neither drop nor lift out
+  sketch inside_plan on xz { half = polygon([[0, -1 mm], [13 mm, -1 mm], [13 mm, high - 39 mm], [bearing_d / 2, high - 39 mm + 13 mm - bearing_d / 2], [bearing_d / 2, high - 5 mm - apart], [6.6 mm, high - 5 mm - apart], [6.6 mm, high - 5 mm], [bearing_d / 2, high - 5 mm], [bearing_d / 2, high + 1 mm], [0, high + 1 mm]]) }
+  inside = cut(inside_plan, axis: y)
+
+  // Way for the switch's wires, inside the wall, down into the hollow
+  sketch wire_plan on xy(high - 7 mm) { way = rect(3 mm, 4.6 mm, center: [11.4 mm, 0]) }
+  wire_way = cut(wire_plan, depth: 36 mm)
+  // Window where the reed switch goes in. It ends up under the skirt, filled with silicone
+  sketch window_plan on yz(20 mm) { window = rect(4.6 mm, 19 mm, center: [0, high - 16.5 mm]) }
+  window = cut(window_plan, depth: 9 mm)
+  // STANDARD MOUNT: four M2.5 pilots from below, 30 x 32 mm apart
+  // why: 9 mm of thread for M2.5 x 14 mm screws. 5 mm left too little against pull-out in a storm
+  mount_pilots = hole(foot.bottom, at: [[-15 mm, 16 mm], [15 mm, 16 mm], [15 mm, -16 mm], [-15 mm, -16 mm]], d: 2.1 mm, depth: 9.5 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame head = place(origin: [0, 0, high], z: [0, 0, 1])
+  frame upper_bearing = place(origin: [0, 0, high - 5 mm], z: [0, 0, 1])
+  frame lower_bearing = place(origin: [0, 0, high - 10.2 mm - apart], z: [0, 0, 1])
+  frame reed_seat = place(origin: [11.6 mm, 0, high - 17 mm], z: [0, 0, 1])
+  frame print_bed = place(foot.bottom, at: [0, 20 mm])
+}

@@ -1,0 +1,6 @@
+{
+ "case": "/mnt/project-files/shared-housing/step/housing.step",
+ "z": 19.85,
+ "ignore": ["Controller and LoRa radio"],
+ "add": [{"name": "Air pressure board on its pins (size from sellers)", "box": [11.5, 15.2, 5], "at": [-1.1, 0.3, 23.9]}]
+}

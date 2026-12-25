@@ -1,0 +1,13 @@
+partdown 3
+part "Reed switch" {
+  bought
+  designation "Reed switch, normally open, 2 x 14 mm glass"
+  color "#9fd0c4"
+  mass 0.2 g
+  param d = 2.2 mm in 1..60 mm "Diameter"
+  param length = 14 mm in 1..400 mm "Length"
+  sketch plan on xy { disc = circle(d: d) }
+  body = extrude(plan, length)
+  frame foot = place(body.bottom, at: [0, 0])
+  frame middle = place(origin: [0, 0, length / 2], z: [0, 0, 1])
+}

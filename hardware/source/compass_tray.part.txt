@@ -1,0 +1,23 @@
+partdown 3
+part "Compass tray" {
+  material "PETG"
+  color "#5f9ea8"
+  made by print(walls: 4, infill: 60)
+  or made by print(walls: 4, infill: 60), material "ASA" (density: 1070 kg/m3)
+  // why: sets the chip 23 mm below the magnet, where the field suits its range
+  param board_z = 22.9 mm in 18..28 mm "Height of the board's underside"
+  // Foot that the pipe's end pushes against the shoulder in the mast
+  sketch foot_plan on xy { foot = circle(d: 33.6 mm) }
+  foot = extrude(foot_plan, 3 mm)
+  sketch post_plan on foot.top { post = circle(d: 24.6 mm) }
+  post = extrude(post_plan, board_z - 3 mm)
+  // Way for the wires, down to the hole in the mast's side
+  sketch wire_plan on post.top { way = rect(9 mm, 8 mm, center: [0, -10 mm]) }
+  wire_way = cut(wire_plan, depth: board_z - 9 mm)
+  // Holes for two cable ties over the board
+  sketch tie_plan on post.top { ties = repeat(rect(3 mm, 1.8 mm), at: [[-6.5 mm, 9 mm], [6.5 mm, 9 mm], [-7 mm, -7.4 mm], [7 mm, -7.4 mm]]) }
+  tie_holes = cut(tie_plan)
+  frame foot_seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame board = place(origin: [0, 0, board_z], z: [0, 0, 1])
+  frame print_bed = place(foot.bottom, at: [0, 3 mm])
+}

@@ -1,0 +1,78 @@
+{
+ "title": "Rotor in a gust",
+ "format": "5.158",
+ "target": 2,
+ "body": "rotor",
+ "inputs": [
+  "(12.9 g * 67 mm + 5.6 g * 45 mm) * (50 m/s * 2 * pi / 1070 mm)^2",
+  "rotor.arm",
+  "rotor.cup_r"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d1lwsgoc2166136261;axis=z;parts=067zc,4,2 34kmh,2,0 4iv5w,4,2 5gjkq,1,0 5rywu,4,1 5uo4o,1,0 8f524,1,0 acm94,1,0 bturf,1,0 cew54,2,0 ct9zi,1,0 cwxdz,1,0 ddtuj,1,0 egr8q,1,0 ek4oh,1,0 f15ex,1,0 fkmr9,2,0 gzcab,2,1 hb9yc,1,0 hesa2,3,0 i5k1j,1,1 i603r,1,0 kwoh1,2,1 lg09o,2,1 lrq3q,1,0 mledy,1,0 nigye,1,0 nxde6,1,0 ny4rz,4,0 ojxsz,1,0 oxsf9,1,0 qk9bi,1,0 rvfg0,1,0 skaq5,2,1 stak5,1,0 uojy0,5,0 ymlmy,1,0 yud2a,1,0 zhrar,1,0;067zc:contact=-72,92,-10.6,-10.6,10.6,10.6 -79.6,82.6,-10.6,-10.6,10.6,10.6 -29,18,-29,-5,-29,0;4iv5w:contact=-72,92,-7.5,-7.5,7.5,7.5 -79.6,82.6,-7.5,-7.5,7.5,7.5 -29,18,5.1,18,6.3,18;5rywu:contact=-72,92,7.8,12.8 -79.6,82.6,-20.2,-15.3 -29,18,-18.5,-15.5;gzcab:contact=-72,92,-4.6,4.6 -79.6,82.6,-4,4 -29,18,0.1,5.1;i5k1j:contact=-72,92,-30.6,30.6 -79.6,82.6,-30.6,30.6 -29,18,-29,0;kwoh1:contact=-72,92,-5.3,5.3 -79.6,82.6,-5.3,5.3 -29,18,-29,-5;lg09o:contact=-72,92,9.1,12 -79.6,82.6,-6.4,-3.4 -29,18,-24,-10;skaq5:contact=-72,92,-4.6,4.6 -79.6,82.6,-4,4 -29,18,-29,18;(12.9 g * 67 mm + 5.6 g * 45 mm) * (50 m/s * 2 * pi / 1070 mm)^2 @  @ (((12.9*67+5.6*45)*(50000*2*pi/1070)^2)/1000000)=96.23058;rotor.arm @ rotor.arm:mm1:68 @ rotor.arm=68;rotor.cup_r @ rotor.cup_r:mm1:24 @ rotor.cup_r=24;#=1onq2gd",
+  "touches": "0=1;0:skaq5=1;1=0;2=0;3=0;4=0",
+  "strength": "formed=",
+  "answer": "source=d1lwsgoc2166136261;axis=z;solid=2291187489;strength=1628680555;up=[0,0,1];asked=2209388286;seconds=21"
+ },
+ "partBox": [
+  [-72,-79.67,-29],
+  [91.99,82.66,18]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "allowances": [
+  {
+   "name": "shaking",
+   "strength": 0.4,
+   "stiffness": 1
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Bolt and washers",
+   "faces": [
+    "bore hole [0,0,-1] from [-2.65,-2.65,6.3] to [2.65,2.65,18] 0t7z-lpm3-314-@p5wn"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Cup A",
+   "faces": [
+    "hollow_a concave [0,-1,0] from [46.82,-0.63,-26.2] to [89.18,24.5,15.82] 0t7z-lpm3-126-@lxdj"
+   ],
+   "force": ["96 N","5 N",0],
+   "supports": false
+  },
+  {
+   "name": "Cup B",
+   "faces": [
+    "hollows concave [0.87,0.5,0] from [-56.71,40.86,-26.2] to [-22.86,77.55,15.82] 0t7z-lpm3-146-@nq21"
+   ],
+   "force": ["-48 N","83.14 N",0],
+   "supports": false
+  },
+  {
+   "name": "Cup C",
+   "faces": [
+    "hollows concave [-0.87,0.5,0] from [-45.14,-76.92,-26.2] to [-11.29,-40.23,15.82] 0t7z-lpm3-146-@vono"
+   ],
+   "force": ["-48 N","-83.14 N",0],
+   "supports": false
+  },
+  {
+   "name": "Ring",
+   "faces": [
+    "safety_ring concave [0,0,1] from [-39.91,6,8] to [63.72,63.99,18] 0t7z-eww0-21-yd0p-oj9l-@sq05",
+    "safety_ring concave [0,0,1] from [-64,-59.58,8] to [-23.38,52.18,18] 0t7z-nq4e-28-yd0p-j3e5-@sq05",
+    "safety_ring concave [0,0,1] from [-26.66,-64,8] to [64,9.55,18] 0t7z-e7qj-19-oj9l-j3e5-@sq05"
+   ],
+   "pressure": "0.0535 MPa",
+   "partial": true,
+   "supports": false
+  }
+ ]
+}

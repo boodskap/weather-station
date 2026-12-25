@@ -1,0 +1,58 @@
+{
+ "title": "Vane, 3 hours",
+ "format": "5.158",
+ "target": 2,
+ "body": "vane",
+ "inputs": [
+  "0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.5 * (vane.tail + vane.nose) * 40 mm"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d3btzam2166136261;axis=z;parts=067zc,4,2 34kmh,2,1 4iv5w,4,2 5gjkq,1,0 5rywu,4,1 8f524,1,0 acm94,1,0 b5uka,1,0 bturf,1,0 cew54,2,0 ct9zi,1,1 cwxdz,1,0 ddtuj,1,0 egr8q,1,0 ek4oh,1,0 f15ex,1,0 fkmr9,2,0 gzcab,2,1 hb9yc,1,0 hesa2,3,0 i5k1j,1,0 i603r,1,0 kwoh1,2,1 lg09o,2,0 lrq3q,1,0 mledy,1,0 nigye,1,1 nxde6,1,0 ny4rz,4,0 ojxsz,1,0 oxsf9,1,1 qk9bi,1,0 rvfg0,1,0 skaq5,2,1 stak5,1,0 uojy0,5,0 ymlmy,1,0 yud2a,1,0 zhrar,1,0;067zc:contact=-112,72.5,-10.9,-10.9,10.9,10.9 -21,21,-10.9,-10.9,10.9,10.9 -42,18,-34.2,-5,-29.2,0;34kmh:contact=-112,72.5,-5.8,5.8 -21,21,-6,6 -42,18,-39.2,-34.2;4iv5w:contact=-112,72.5,-7.5,-7.5,7.5,7.5 -21,21,-7.5,-7.5,7.5,7.5 -42,18,5.1,18,6.3,18;5rywu:contact=-112,72.5,-2.9,2.9 -21,21,-2.5,2.5 -42,18,-42,-41.8;ct9zi:contact=-112,72.5,-28.4,28.4 -21,21,-21,21 -42,18,-42,0;gzcab:contact=-112,72.5,-4.6,4.6 -21,21,-4,4 -42,18,0.1,5.1;kwoh1:contact=-112,72.5,-5.5,5.5 -21,21,-5.5,5.5 -42,18,-29.2,-5;nigye:contact=-112,72.5,56.5,71.5 -21,21,-6.5,6.5 -42,18,-12,18;oxsf9:contact=-112,72.5,-8.9,8.9 -21,21,-8.9,8.9 -42,18,-42,-34.8;skaq5:contact=-112,72.5,-4.6,4.6 -21,21,-4,4 -42,18,-40.8,18;0.5 * 1.2 kg/m3 * (50 m/s)^2 * 1.5 * (vane.tail + vane.nose) * 40 mm @ vane.tail:mm1:112 vane.nose:mm1:64 @ ((0.5*0.0000012*(50000)^2*1.5*(vane.tail+vane.nose)*40)/1000000)=15.84;nigye:layout=530,0,64,0,5.7,184.5,42,60;#=1qegt8v",
+  "touches": "0=1;0:skaq5=1;1=0;2=0.67;2:nigye=0.67",
+  "strength": "formed=",
+  "answer": "source=d3btzam2166136261;axis=z;solid=2042933762;strength=3623216298;up=[0,0,1];asked=1029120663;seconds=10"
+ },
+ "partBox": [
+  [-112,-21,-42],
+  [72.5,21,18]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "10800 s",
+ "temperature": "60 °C",
+ "allowances": [
+  {
+   "name": "shaking",
+   "strength": 0.5,
+   "stiffness": 1
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Bolt and washers",
+   "faces": [
+    "bore hole [0,0,-1] from [-2.65,-2.65,6.3] to [2.65,2.65,18] 0t7z-lpm3-314-@p5wn"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Fin",
+   "faces": [
+    "fin flat [0,-1,0] from [-112,-2,-42] to [-39.39,-2,4] 0t7z-lpm3-44-@s9bl",
+    "rib flat [0,-1,0] from [-102,-4,-34] to [-66,-4,10] 0t7z-lpm3-64-@d74p"
+   ],
+   "force": [0,"4.88 N",0],
+   "supports": false
+  },
+  {
+   "name": "Nose",
+   "faces": [
+    "boss convex [0,0,1] from [55.5,-8.5,-2] to [72.5,8.5,18] 0t7z-lpm3-287-@a66j"
+   ],
+   "force": [0,"2 N",0],
+   "supports": false
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+partdown 3
+part "Steel pipe frame" {
+  made by thread as "Threaded steel pipe and fittings"
+  material "Mild steel pipe" (density: 7850 kg/m3, modulus: 200 GPa, yield: 195 MPa)
+  color "#aab1b7"
+  param arm = 260 mm in 240..320 mm "Middle to each end"
+  param side_up = 100 mm in 90..160 mm "Side pipes above the arm"
+  param middle_up = 190 mm in 170..260 mm "Middle pipe above the arm"
+  param pole = 330 mm in 200..1500 mm "Pole below the arm"
+  let od = 33.7 mm
+  let bore_d = 27.3 mm
+  // 1 inch pipes: a cross on the pole, an arm to each side, an elbow at each end
+  arm_pipe = tube(along: [[-arm, 0, side_up], [-arm, 0, 0], [arm, 0, 0], [arm, 0, side_up]], d: od, bend: 26 mm)
+  middle_pipe = tube(along: [[0, 0, -pole], [0, 0, middle_up]], d: od)
+  // rough: the fittings' thick bodies, without their threads
+  left_elbow = tube(along: [[-arm, 0, 38 mm], [-arm, 0, 0], [-arm + 38 mm, 0, 0]], d: 43 mm, bend: 26 mm)
+  right_elbow = tube(along: [[arm - 38 mm, 0, 0], [arm, 0, 0], [arm, 0, 38 mm]], d: 43 mm, bend: 26 mm)
+  cross_a = tube(along: [[-38 mm, 0, 0], [38 mm, 0, 0]], d: 43 mm)
+  cross_b = tube(along: [[0, 0, -38 mm], [0, 0, 38 mm]], d: 43 mm)
+  // Hollow
+  arm_bore = cut(along: [[-arm, 0, side_up + 1 mm], [-arm, 0, 0], [arm, 0, 0], [arm, 0, side_up + 1 mm]], d: bore_d, bend: 26 mm)
+  middle_bore = cut(along: [[0, 0, -pole - 1 mm], [0, 0, middle_up + 1 mm]], d: bore_d)
+
+  frame left_end = place(origin: [-arm, 0, side_up], z: [0, 0, 1])
+  frame right_end = place(origin: [arm, 0, side_up], z: [0, 0, 1])
+  frame middle_end = place(origin: [0, 0, middle_up], z: [0, 0, 1])
+}
