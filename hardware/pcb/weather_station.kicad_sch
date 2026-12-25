@@ -1,5 +1,5 @@
 (kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "a9123013-d264-5088-80d8-7288130c60a3") (paper "A3")
-(title_block (title "Weather station board") (date "2026-12-25") (rev "0.1") (company "Boodskap, MIT licence") (comment 1 "Untested prototype"))
+(title_block (title "Weather station board") (date "2026-12-25") (rev "0.2") (company "Boodskap, MIT licence") (comment 1 "Untested prototype"))
 (lib_symbols (symbol "boodskap:XIAO_nRF52840"
     (exclude_from_sim no)
     (in_bom yes)
@@ -1555,6 +1555,339 @@
             (font
               (size 1.27 1.27))))))
     (embedded_fonts no))
+(symbol "Power_Protection:USBLC6-2SC6"
+    (pin_names
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0.635 5.715 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "USBLC6-2SC6"
+      (at 0.635 3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+      (at 1.27 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+      (at 1.27 -8.255 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "usb ethernet video"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "SOT?23*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "USBLC6-2SC6_0_0"
+      (circle
+        (center -1.524 0)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center -0.508 2.032)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center -0.508 -4.572)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0.508 2.032)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0.508 -4.572)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 1.524 -2.54)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "USBLC6-2SC6_0_1"
+      (polyline
+        (pts
+          (xy -2.54 0)
+          (xy 2.54 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.54 -2.54)
+          (xy 2.54 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.032 0.508)
+          (xy -1.016 0.508)
+          (xy -1.524 1.524)
+          (xy -2.032 0.508))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.032 -3.048)
+          (xy -1.016 -3.048))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.016 1.524)
+          (xy -2.032 1.524))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.016 -4.064)
+          (xy -2.032 -4.064)
+          (xy -1.524 -3.048)
+          (xy -1.016 -4.064))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.508 -1.143)
+          (xy -0.508 -0.762)
+          (xy 0.508 -0.762))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy -0.508 2.032)
+          (xy 0.508 2.032)
+          (xy 0 1.524)
+          (xy 0 -4.064)
+          (xy -0.508 -4.572)
+          (xy 0.508 -4.572)
+          (xy 0 -5.08))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.508 -1.778)
+          (xy -0.508 -1.778)
+          (xy 0 -0.762)
+          (xy 0.508 -1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.016 1.524)
+          (xy 2.032 1.524))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.016 -3.048)
+          (xy 2.032 -3.048))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.032 0.508)
+          (xy 1.016 0.508)
+          (xy 1.524 1.524)
+          (xy 2.032 0.508))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.032 -4.064)
+          (xy 1.016 -4.064)
+          (xy 1.524 -3.048)
+          (xy 2.032 -4.064))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "USBLC6-2SC6_1_1"
+      (rectangle
+        (start -2.54 2.794)
+        (end 2.54 -5.334)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (polyline
+        (pts
+          (xy -0.508 2.032)
+          (xy -1.524 2.032)
+          (xy -1.524 -4.572)
+          (xy -0.508 -4.572))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.508 -4.572)
+          (xy 1.524 -4.572)
+          (xy 1.524 2.032)
+          (xy 0.508 2.032))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "I/O1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 2.54)
+        (name "I/O2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 5.08 270)
+        (length 2.54)
+        (name "VBUS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -7.62 90)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 5.08 0 180)
+        (length 2.54)
+        (name "I/O1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 5.08 -2.54 180)
+        (length 2.54)
+        (name "I/O2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
 (symbol "Connector_Generic:Conn_01x04"
     (pin_names
       (offset 1.016)
@@ -2001,207 +2334,255 @@
 (label "+5V" (at 123.19 96.52 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "66ad1b2d-f7ea-57d3-8f46-69f20d1910ce"))
 (wire (pts (xy 133.35 96.52) (xy 135.89 96.52)) (stroke (width 0) (type default)) (uuid "9d848209-b7ae-5ebb-bf8b-dfbdbaaaab4c"))
 (label "SOLAR" (at 135.89 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "999995b4-6cb6-5578-9f48-89dad141d2ca"))
-(rectangle (start 157.48 83.82) (end 241.30 134.62) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "9694c4a2-d488-596e-b86d-c90a8b069811"))
+(rectangle (start 157.48 83.82) (end 317.50 137.16) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "9694c4a2-d488-596e-b86d-c90a8b069811"))
 (text "Cable to the mast" (exclude_from_sim no) (at 158.98 82.82 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "5b5fc8ba-5aea-535f-b2a0-dc9ffac54bef"))
-(symbol (lib_id "Connector_Generic:Conn_01x06") (at 182.88 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "74d69964-13d6-5fd3-b7fa-155ca56082fb")
-  (property "Reference" "J4" (at 182.88 100.14 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "MAST" (at 182.88 121.24 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical" (at 182.88 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 182.88 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "JST XH socket, 6 pins, upright" (at 182.88 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "B6B-XH-A" (at 182.88 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol (lib_id "Connector_Generic:Conn_01x06") (at 182.88 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "74d69964-13d6-5fd3-b7fa-155ca56082fb")
+  (property "Reference" "J4" (at 182.88 102.68 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MAST" (at 182.88 123.78 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "JST XH socket, 6 pins, upright" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "B6B-XH-A" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "J4") (unit 1)))))
-(wire (pts (xy 177.80 104.14) (xy 175.26 104.14)) (stroke (width 0) (type default)) (uuid "fe6c175b-d360-56d6-909a-59b2eabe866d"))
-(label "OUT_3V3" (at 175.26 104.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6a81b3f2-cb10-5e2f-9e0a-893fd16d1cf4"))
-(wire (pts (xy 177.80 106.68) (xy 175.26 106.68)) (stroke (width 0) (type default)) (uuid "cc113f1f-45df-57b8-9758-7eef20e4b07f"))
-(symbol (lib_id "power:GND") (at 175.26 106.68 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "069f90c0-165f-5985-8c94-015e8c54f06a")
-  (property "Reference" "#PWR014" (at 175.26 101.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 170.26 106.68 90) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 177.80 106.68) (xy 175.26 106.68)) (stroke (width 0) (type default)) (uuid "381768d8-31a6-5a11-9823-cf1bdd672338"))
+(label "OUT_3V3" (at 175.26 106.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "80b05eaa-d27c-54eb-9ab5-930ca667cdfe"))
+(wire (pts (xy 177.80 109.22) (xy 175.26 109.22)) (stroke (width 0) (type default)) (uuid "c24a72b8-1754-557e-a96d-b196e50d017d"))
+(symbol (lib_id "power:GND") (at 175.26 109.22 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "069f90c0-165f-5985-8c94-015e8c54f06a")
+  (property "Reference" "#PWR014" (at 175.26 104.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 170.26 109.22 90) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR014") (unit 1)))))
-(wire (pts (xy 177.80 109.22) (xy 175.26 109.22)) (stroke (width 0) (type default)) (uuid "c24a72b8-1754-557e-a96d-b196e50d017d"))
-(label "OUT_SCL" (at 175.26 109.22 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "eb4f01dc-3d92-5418-8765-8c0650524db4"))
 (wire (pts (xy 177.80 111.76) (xy 175.26 111.76)) (stroke (width 0) (type default)) (uuid "d11a5d04-6124-5778-9d85-65162874ee09"))
-(label "OUT_SDA" (at 175.26 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e91a0bd6-1f1f-5f0f-9680-d3a2c4f761cb"))
-(wire (pts (xy 177.80 114.30) (xy 175.26 114.30)) (stroke (width 0) (type default)) (uuid "6a8de4a2-feb5-5e29-bda7-194baca585f4"))
-(label "RAIN" (at 175.26 114.30 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f6df9334-3e73-529e-9f8e-b457ecb9fc19"))
+(label "OUT_SCL" (at 175.26 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e91a0bd6-1f1f-5f0f-9680-d3a2c4f761cb"))
+(wire (pts (xy 177.80 114.30) (xy 175.26 114.30)) (stroke (width 0) (type default)) (uuid "f3315540-7974-544b-9147-ba403b088fd1"))
+(label "OUT_SDA" (at 175.26 114.30 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "03c092cd-2ba3-5242-82b8-4f7d42e4ef59"))
 (wire (pts (xy 177.80 116.84) (xy 175.26 116.84)) (stroke (width 0) (type default)) (uuid "cf6a625f-6166-510a-83e7-7eaab9e3593e"))
-(label "ROTOR" (at 175.26 116.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ec0c4f15-37df-5019-944f-de4b3e0a7f82"))
-(symbol (lib_id "Device:R") (at 190.50 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3e9b6060-80ff-51c5-b5b8-fae509e7d569")
-  (property "Reference" "R2" (at 196.10 107.62 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "47" (at 196.90 110.42 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (at 190.50 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 190.50 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 47, 1206" (at 190.50 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "47 1% 1206" (at 190.50 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R2") (unit 1)))))
-(wire (pts (xy 190.50 105.41) (xy 190.50 102.87)) (stroke (width 0) (type default)) (uuid "3cecc121-9579-5854-bb82-069dbf6f8e42"))
-(symbol (lib_id "power:+3V3") (at 190.50 102.87 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "f3c16fd5-1a2e-5e8f-932d-0698f59f1316")
-  (property "Reference" "#PWR015" (at 190.50 97.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "+3V3" (at 190.50 98.67 0) (effects (font (size 1.27 1.27))))
+(label "RAIN" (at 175.26 116.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ec0c4f15-37df-5019-944f-de4b3e0a7f82"))
+(wire (pts (xy 177.80 119.38) (xy 175.26 119.38)) (stroke (width 0) (type default)) (uuid "1833ac8b-5342-5368-b0ec-8058924336f4"))
+(label "ROTOR" (at 175.26 119.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "102154c4-494a-517f-937e-2b92607ec715"))
+(symbol (lib_id "Power_Protection:USBLC6-2SC6") (at 205.74 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e02172cd-9d91-5288-8e79-4fe274675c3d")
+  (property "Reference" "U3" (at 205.74 102.68 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "USBLC6-2SC6" (at 205.74 123.78 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 205.74 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 205.74 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Protection against static and surges for two wires, SOT-23-6" (at 205.74 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "USBLC6-2SC6" (at 205.74 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "U3") (unit 1)))))
+(wire (pts (xy 200.66 111.76) (xy 198.12 111.76)) (stroke (width 0) (type default)) (uuid "d4b7655a-142b-5cf5-88d0-675b4598252e"))
+(label "OUT_SCL" (at 198.12 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fa664fe4-8dc4-59e5-b253-69531a33e951"))
+(wire (pts (xy 200.66 114.30) (xy 198.12 114.30)) (stroke (width 0) (type default)) (uuid "e75c4205-d3da-594a-89ec-09da3e2ed4c1"))
+(label "OUT_SDA" (at 198.12 114.30 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d66d49fc-991a-5a65-ac7f-e4b1b5a88e8e"))
+(wire (pts (xy 205.74 106.68) (xy 205.74 104.14)) (stroke (width 0) (type default)) (uuid "25afebb9-c5d1-5f4d-a40d-ed0c5902fdd5"))
+(label "OUT_3V3" (at 205.74 104.14 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b8a78f4f-517f-53ea-bc42-c130068c03f1"))
+(wire (pts (xy 205.74 119.38) (xy 205.74 121.92)) (stroke (width 0) (type default)) (uuid "9618afa1-4bd3-5beb-b93f-f1c7625723f4"))
+(symbol (lib_id "power:GND") (at 205.74 121.92 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "f3c16fd5-1a2e-5e8f-932d-0698f59f1316")
+  (property "Reference" "#PWR015" (at 205.74 116.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 205.74 126.12 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR015") (unit 1)))))
-(wire (pts (xy 190.50 113.03) (xy 190.50 115.57)) (stroke (width 0) (type default)) (uuid "5fcb4012-8831-534a-a805-eb83f944aef3"))
-(label "OUT_3V3" (at 190.50 115.57 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d7c62825-9e78-57e2-aa6d-69ebf5570e1e"))
-(symbol (lib_id "Device:C") (at 200.66 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "647456b7-2403-5be6-bd0b-c150320a6d92")
-  (property "Reference" "C3" (at 206.26 107.62 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "1uF" (at 207.46 110.42 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 200.66 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 200.66 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Ceramic capacitor 1uF, X7R 16 V, 0805" (at 200.66 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "1uF X7R 16 V 0805" (at 200.66 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "C3") (unit 1)))))
-(wire (pts (xy 200.66 105.41) (xy 200.66 102.87)) (stroke (width 0) (type default)) (uuid "16ed6a93-e35a-5ee4-b8bd-367afc1ae865"))
-(label "OUT_3V3" (at 200.66 102.87 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3bf163b6-3426-5f56-a034-7bce982efd1a"))
-(wire (pts (xy 200.66 113.03) (xy 200.66 115.57)) (stroke (width 0) (type default)) (uuid "c9fcf4c5-e352-5a7f-9a8b-39413e0c5d3e"))
-(symbol (lib_id "power:GND") (at 200.66 115.57 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "de00b48d-da7a-5739-9898-f7069e4ea62d")
-  (property "Reference" "#PWR016" (at 200.66 110.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 200.66 119.77 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 210.82 111.76) (xy 213.36 111.76)) (stroke (width 0) (type default)) (uuid "64aa28f5-ea6c-5bb4-9e43-660231dc15b4"))
+(label "OUT_SCL" (at 213.36 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "093ca932-5345-57d8-865f-9db932475986"))
+(wire (pts (xy 210.82 114.30) (xy 213.36 114.30)) (stroke (width 0) (type default)) (uuid "96b1d27a-6c47-50eb-8186-430cd79d7bf9"))
+(label "OUT_SDA" (at 213.36 114.30 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7697734f-f711-5b3c-93d2-4a84cf6e9100"))
+(symbol (lib_id "Power_Protection:USBLC6-2SC6") (at 243.84 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2f10eadb-64bd-5096-9df7-fe37d6cb0d8c")
+  (property "Reference" "U4" (at 243.84 102.68 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "USBLC6-2SC6" (at 243.84 123.78 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 243.84 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 243.84 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Protection against static and surges for two wires, SOT-23-6" (at 243.84 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "USBLC6-2SC6" (at 243.84 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "U4") (unit 1)))))
+(wire (pts (xy 238.76 111.76) (xy 236.22 111.76)) (stroke (width 0) (type default)) (uuid "7869ba7d-90aa-5323-a5ef-ecd820d37e0a"))
+(label "RAIN" (at 236.22 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fe4d6887-9f50-5397-a151-f5d70f2d8e44"))
+(wire (pts (xy 238.76 114.30) (xy 236.22 114.30)) (stroke (width 0) (type default)) (uuid "0c86b932-7e42-5856-b80c-6b4be23af228"))
+(label "ROTOR" (at 236.22 114.30 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "aa68f31a-1aa2-5b52-addf-2a325610922d"))
+(wire (pts (xy 243.84 106.68) (xy 243.84 104.14)) (stroke (width 0) (type default)) (uuid "a92c0057-cb9f-58be-ab24-8b6642d234aa"))
+(label "OUT_3V3" (at 243.84 104.14 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3d54752b-4067-513c-a97b-45e4f14491e1"))
+(wire (pts (xy 243.84 119.38) (xy 243.84 121.92)) (stroke (width 0) (type default)) (uuid "3094fdad-d00d-5a85-b3fa-38d6c426f34d"))
+(symbol (lib_id "power:GND") (at 243.84 121.92 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "de00b48d-da7a-5739-9898-f7069e4ea62d")
+  (property "Reference" "#PWR016" (at 243.84 116.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 243.84 126.12 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR016") (unit 1)))))
-(symbol (lib_id "Device:R") (at 213.36 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "eb77ba12-7b41-5b91-a225-457098239d37")
-  (property "Reference" "R3" (at 218.96 107.62 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "100" (at 220.16 110.42 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 213.36 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 213.36 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 100, 0805" (at 213.36 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "100 1% 0805" (at 213.36 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R3") (unit 1)))))
-(wire (pts (xy 213.36 105.41) (xy 213.36 102.87)) (stroke (width 0) (type default)) (uuid "73d66ab3-62d1-503d-b571-2a178ac1e647"))
-(label "SCL" (at 213.36 102.87 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "eaa970b7-f5c3-583c-a0f1-da68aca8c81c"))
-(wire (pts (xy 213.36 113.03) (xy 213.36 115.57)) (stroke (width 0) (type default)) (uuid "caa4aee6-92b5-59f9-9ca9-8f88a95bcaee"))
-(label "OUT_SCL" (at 213.36 115.57 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "45cea579-f838-5b7b-985c-da6b353abcdb"))
-(symbol (lib_id "Device:R") (at 226.06 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d55e254-80df-5efb-9cd1-121e570d9c89")
-  (property "Reference" "R4" (at 231.66 107.62 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "100" (at 232.86 110.42 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 226.06 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 226.06 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 100, 0805" (at 226.06 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "100 1% 0805" (at 226.06 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R4") (unit 1)))))
-(wire (pts (xy 226.06 105.41) (xy 226.06 102.87)) (stroke (width 0) (type default)) (uuid "78cc734b-b2cd-5298-96a6-ffe3f0d2612c"))
-(label "SDA" (at 226.06 102.87 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ea06bd09-d3e6-5b77-b122-f294d4edc42a"))
-(wire (pts (xy 226.06 113.03) (xy 226.06 115.57)) (stroke (width 0) (type default)) (uuid "3ffb8916-973b-50c1-87b7-a68dc00d2213"))
-(label "OUT_SDA" (at 226.06 115.57 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2ef8e748-979b-5c54-8b75-1dd1bb36f256"))
-(rectangle (start 248.92 83.82) (end 340.36 139.70) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "6cfba513-43cc-54f7-8080-59c5920e8a75"))
-(text "Rain switch and rotor switch on one pin" (exclude_from_sim no) (at 250.42 82.82 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "fe6db963-dffc-53c2-844f-8f1b333bab41"))
-(symbol (lib_id "Device:R") (at 256.54 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "604cb44a-8019-5d56-97b7-827175ba0832")
-  (property "Reference" "R5" (at 262.14 110.16 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "100k" (at 263.74 112.96 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 256.54 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 256.54 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 100k, 0805" (at 256.54 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "100k 1% 0805" (at 256.54 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R5") (unit 1)))))
-(wire (pts (xy 256.54 107.95) (xy 256.54 105.41)) (stroke (width 0) (type default)) (uuid "bf50fe47-3458-544b-911e-a83450ea8369"))
-(symbol (lib_id "power:+3V3") (at 256.54 105.41 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "362cc0fd-1daa-5223-8158-3f1411c14fec")
-  (property "Reference" "#PWR017" (at 256.54 100.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "+3V3" (at 256.54 101.21 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 248.92 111.76) (xy 251.46 111.76)) (stroke (width 0) (type default)) (uuid "eddb312a-933f-57f9-91b7-55770535d83b"))
+(label "RAIN" (at 251.46 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7fff06a8-02c2-5e40-b2a5-16ceddc4f426"))
+(wire (pts (xy 248.92 114.30) (xy 251.46 114.30)) (stroke (width 0) (type default)) (uuid "c652bc59-4a35-5b03-ba02-c10c1b6533be"))
+(label "ROTOR" (at 251.46 114.30 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6aafed32-6827-54dd-b7fa-79c2761cec7e"))
+(symbol (lib_id "Device:R") (at 266.70 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3e9b6060-80ff-51c5-b5b8-fae509e7d569")
+  (property "Reference" "R2" (at 272.30 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "47" (at 273.10 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (at 266.70 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 266.70 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 47, 1206" (at 266.70 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "47 1% 1206" (at 266.70 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R2") (unit 1)))))
+(wire (pts (xy 266.70 107.95) (xy 266.70 105.41)) (stroke (width 0) (type default)) (uuid "2c95d73f-e57c-5b00-a3f8-b62e76be4671"))
+(symbol (lib_id "power:+3V3") (at 266.70 105.41 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "362cc0fd-1daa-5223-8158-3f1411c14fec")
+  (property "Reference" "#PWR017" (at 266.70 100.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "+3V3" (at 266.70 101.21 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR017") (unit 1)))))
-(wire (pts (xy 256.54 115.57) (xy 256.54 118.11)) (stroke (width 0) (type default)) (uuid "35d1a035-6106-50bf-8c4d-4fe5b51a9987"))
-(label "SWITCHES" (at 256.54 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "67db66c8-0645-5403-952a-fd203d1244f1"))
-(symbol (lib_id "Device:C") (at 271.78 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "18ef4421-7b6a-5c31-8ede-dde362894747")
-  (property "Reference" "C4" (at 277.38 110.16 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "470pF" (at 279.38 112.96 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Ceramic capacitor 470pF, C0G 50 V, 0805" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "470pF C0G 50 V 0805" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "C4") (unit 1)))))
-(wire (pts (xy 271.78 107.95) (xy 271.78 105.41)) (stroke (width 0) (type default)) (uuid "1267d90f-a834-523d-b576-fc2e795ae494"))
-(label "SWITCHES" (at 271.78 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "591809ba-4b71-5f7b-ab6d-dd56f5f753e2"))
-(wire (pts (xy 271.78 115.57) (xy 271.78 118.11)) (stroke (width 0) (type default)) (uuid "a18c5904-5497-51ce-8f16-2483692aa0bf"))
-(symbol (lib_id "power:GND") (at 271.78 118.11 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "8b567f25-ecd5-5616-a0eb-6ce6874c7d6d")
-  (property "Reference" "#PWR018" (at 271.78 113.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 271.78 122.31 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 266.70 115.57) (xy 266.70 118.11)) (stroke (width 0) (type default)) (uuid "f73b229d-4a02-54ea-ad35-c0321bd17d6b"))
+(label "OUT_3V3" (at 266.70 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "69c5a624-b981-543f-b61c-17a33f2b94d6"))
+(symbol (lib_id "Device:C") (at 276.86 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "647456b7-2403-5be6-bd0b-c150320a6d92")
+  (property "Reference" "C3" (at 282.46 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1uF" (at 283.66 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 276.86 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 276.86 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 1uF, X7R 16 V, 0805" (at 276.86 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "1uF X7R 16 V 0805" (at 276.86 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "C3") (unit 1)))))
+(wire (pts (xy 276.86 107.95) (xy 276.86 105.41)) (stroke (width 0) (type default)) (uuid "2dfceec0-2e5d-5002-93ee-15724d469645"))
+(label "OUT_3V3" (at 276.86 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "97c8d548-2124-5238-ad78-385abd716ec6"))
+(wire (pts (xy 276.86 115.57) (xy 276.86 118.11)) (stroke (width 0) (type default)) (uuid "5c5fba38-60f3-5297-8c6b-0c663310d58f"))
+(symbol (lib_id "power:GND") (at 276.86 118.11 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "8b567f25-ecd5-5616-a0eb-6ce6874c7d6d")
+  (property "Reference" "#PWR018" (at 276.86 113.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 276.86 122.31 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR018") (unit 1)))))
-(symbol (lib_id "Device:R") (at 287.02 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6691e9eb-ccf4-5f8b-b78d-73b020999fe3")
-  (property "Reference" "R6" (at 292.62 110.16 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "470k" (at 294.22 112.96 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 287.02 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 287.02 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 470k, 0805" (at 287.02 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "470k 1% 0805" (at 287.02 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R6") (unit 1)))))
-(wire (pts (xy 287.02 107.95) (xy 287.02 105.41)) (stroke (width 0) (type default)) (uuid "05b56f51-6f32-53d6-aea5-a0d64e3be818"))
-(label "SWITCHES" (at 287.02 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "03d29506-4c57-59d4-99cc-a1ca69966002"))
-(wire (pts (xy 287.02 115.57) (xy 287.02 118.11)) (stroke (width 0) (type default)) (uuid "391f6a77-904a-539b-a819-60885612c7b7"))
-(label "RAIN" (at 287.02 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1799956e-f5ee-5516-9327-7d6381e3db7f"))
-(symbol (lib_id "Device:R") (at 299.72 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a48c023b-af3c-52cf-820e-576c8a70f949")
-  (property "Reference" "R7" (at 305.32 110.16 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "1k" (at 306.12 112.96 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 299.72 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 299.72 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 1k, 0805" (at 299.72 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "1k 1% 0805" (at 299.72 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R7") (unit 1)))))
-(wire (pts (xy 299.72 107.95) (xy 299.72 105.41)) (stroke (width 0) (type default)) (uuid "8157787c-7ad7-5420-9327-e794c9faac74"))
-(label "SWITCHES" (at 299.72 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "696296e8-f4be-5f99-93a1-4023a0721782"))
-(wire (pts (xy 299.72 115.57) (xy 299.72 118.11)) (stroke (width 0) (type default)) (uuid "a0535690-ae7f-5411-92cf-c7dcb9eb34de"))
-(label "ROTOR_IN" (at 299.72 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c2d89f79-cc58-50f1-a074-a4fba12ec91a"))
-(symbol (lib_id "Device:C") (at 312.42 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fadfadfb-4d66-52f6-8ff3-11a972b655de")
-  (property "Reference" "C5" (at 318.02 110.16 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "4.7nF" (at 320.02 112.96 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 312.42 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 312.42 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Ceramic capacitor 4.7nF, C0G 50 V, 0805" (at 312.42 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "4.7nF C0G 50 V 0805" (at 312.42 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "C5") (unit 1)))))
-(wire (pts (xy 312.42 107.95) (xy 312.42 105.41)) (stroke (width 0) (type default)) (uuid "1ec923cc-bd34-51e9-94ac-4605d414bdcb"))
-(label "ROTOR_IN" (at 312.42 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6d4de593-ecfe-5f29-ba7e-97ab3d8e2e3c"))
-(wire (pts (xy 312.42 115.57) (xy 312.42 118.11)) (stroke (width 0) (type default)) (uuid "32853dd0-5b69-5ca1-b50b-ed2da0160107"))
-(label "ROTOR" (at 312.42 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8cc5e037-526b-5a80-a716-1a6323c13094"))
-(symbol (lib_id "Device:R") (at 327.66 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac2b9790-d6c0-57f9-bdb0-d57f2db00e0a")
-  (property "Reference" "R8" (at 333.26 110.16 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "1M" (at 334.06 112.96 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 327.66 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 327.66 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 1M, 0805" (at 327.66 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "1M 1% 0805" (at 327.66 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R8") (unit 1)))))
-(wire (pts (xy 327.66 107.95) (xy 327.66 105.41)) (stroke (width 0) (type default)) (uuid "41231f46-476d-5475-86d0-043780a934d5"))
-(label "ROTOR_IN" (at 327.66 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1919334c-a237-5d19-86de-a82e20d8c6a8"))
-(wire (pts (xy 327.66 115.57) (xy 327.66 118.11)) (stroke (width 0) (type default)) (uuid "fab9c36a-1d42-5e15-85ec-6a49918b1338"))
-(label "ROTOR" (at 327.66 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bac0ea30-a10c-5cac-999c-dcf1fa44de92"))
-(rectangle (start 347.98 83.82) (end 414.02 111.76) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "05428f99-1455-59e9-9b87-1fd5d28c45ed"))
-(text "Air pressure board (GY-BMP280)" (exclude_from_sim no) (at 349.48 82.82 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "5c702716-6a3b-5fce-b768-f5a0e8fffe30"))
-(symbol (lib_id "Connector_Generic:Conn_01x04") (at 368.30 96.52 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "7e896b74-a9f3-530f-97e0-a60bed1f3853")
-  (property "Reference" "J5" (at 368.30 89.98 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "PRESSURE" (at 368.30 106.00 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "boodskap:Wires_1x04_P2.54mm" (at 368.30 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 368.30 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "4 holes for soldered wires" (at 368.30 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "" (at 368.30 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "J5") (unit 1)))))
-(wire (pts (xy 363.22 93.98) (xy 360.68 93.98)) (stroke (width 0) (type default)) (uuid "b5d0f415-a4dd-5866-8e58-f0a20be767f3"))
-(symbol (lib_id "power:+3V3") (at 360.68 93.98 90) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "cf4b6a9e-3e19-57b7-8e2d-ce23436b24a5")
-  (property "Reference" "#PWR019" (at 360.68 88.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "+3V3" (at 355.68 93.98 90) (effects (font (size 1.27 1.27))))
+(symbol (lib_id "Device:R") (at 292.10 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "eb77ba12-7b41-5b91-a225-457098239d37")
+  (property "Reference" "R3" (at 297.70 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "100" (at 298.90 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 292.10 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 292.10 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 100, 0805" (at 292.10 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "100 1% 0805" (at 292.10 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R3") (unit 1)))))
+(wire (pts (xy 292.10 107.95) (xy 292.10 105.41)) (stroke (width 0) (type default)) (uuid "8e0310ec-9350-5199-b7dd-79ece00ea135"))
+(label "SCL" (at 292.10 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "72b81ce9-08a8-5322-bbcf-9c58f7dc54d6"))
+(wire (pts (xy 292.10 115.57) (xy 292.10 118.11)) (stroke (width 0) (type default)) (uuid "e0f6f247-e3aa-51b5-89f2-2b71ce834208"))
+(label "OUT_SCL" (at 292.10 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "926f4a01-11c5-5321-b50d-4fdc67c4f741"))
+(symbol (lib_id "Device:R") (at 304.80 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d55e254-80df-5efb-9cd1-121e570d9c89")
+  (property "Reference" "R4" (at 310.40 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "100" (at 311.60 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 304.80 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 304.80 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 100, 0805" (at 304.80 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "100 1% 0805" (at 304.80 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R4") (unit 1)))))
+(wire (pts (xy 304.80 107.95) (xy 304.80 105.41)) (stroke (width 0) (type default)) (uuid "c03918d7-09a4-53fe-acaa-941e9bad25ba"))
+(label "SDA" (at 304.80 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6b211e3a-7932-552b-9950-d53bc75c7423"))
+(wire (pts (xy 304.80 115.57) (xy 304.80 118.11)) (stroke (width 0) (type default)) (uuid "db132157-79e8-5928-a7cb-cd92653c0a24"))
+(label "OUT_SDA" (at 304.80 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b7a171db-564c-50e8-a0b9-5d43ce01ce64"))
+(rectangle (start 15.24 144.78) (end 106.68 200.66) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "6cfba513-43cc-54f7-8080-59c5920e8a75"))
+(text "Rain switch and rotor switch on one pin" (exclude_from_sim no) (at 16.74 143.78 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "fe6db963-dffc-53c2-844f-8f1b333bab41"))
+(symbol (lib_id "Device:R") (at 22.86 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "604cb44a-8019-5d56-97b7-827175ba0832")
+  (property "Reference" "R5" (at 28.46 171.12 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "100k" (at 30.06 173.92 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 22.86 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 22.86 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 100k, 0805" (at 22.86 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "100k 1% 0805" (at 22.86 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R5") (unit 1)))))
+(wire (pts (xy 22.86 168.91) (xy 22.86 166.37)) (stroke (width 0) (type default)) (uuid "d74280e3-4720-589b-84e0-14b5860c2a33"))
+(symbol (lib_id "power:+3V3") (at 22.86 166.37 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "cf4b6a9e-3e19-57b7-8e2d-ce23436b24a5")
+  (property "Reference" "#PWR019" (at 22.86 161.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "+3V3" (at 22.86 162.17 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR019") (unit 1)))))
-(wire (pts (xy 363.22 96.52) (xy 360.68 96.52)) (stroke (width 0) (type default)) (uuid "17991738-f411-55fd-9872-e70dfc4a5d7a"))
-(symbol (lib_id "power:GND") (at 360.68 96.52 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "96138c7f-8ba2-51ca-9b42-3c7244428a87")
-  (property "Reference" "#PWR020" (at 360.68 91.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 355.68 96.52 90) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 22.86 176.53) (xy 22.86 179.07)) (stroke (width 0) (type default)) (uuid "a29810ee-56a0-534b-b643-db17fd67756b"))
+(label "SWITCHES" (at 22.86 179.07 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a3d83f8f-fda5-516d-896c-1829f8450b77"))
+(symbol (lib_id "Device:C") (at 38.10 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "18ef4421-7b6a-5c31-8ede-dde362894747")
+  (property "Reference" "C4" (at 43.70 171.12 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "470pF" (at 45.70 173.92 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 38.10 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 38.10 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 470pF, C0G 50 V, 0805" (at 38.10 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "470pF C0G 50 V 0805" (at 38.10 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "C4") (unit 1)))))
+(wire (pts (xy 38.10 168.91) (xy 38.10 166.37)) (stroke (width 0) (type default)) (uuid "c994a711-6c4b-5c2f-8e75-cc0cb4783980"))
+(label "SWITCHES" (at 38.10 166.37 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ea862044-08dc-58ed-b084-9acb67da1792"))
+(wire (pts (xy 38.10 176.53) (xy 38.10 179.07)) (stroke (width 0) (type default)) (uuid "c91dd7d3-5101-5ab7-b2b5-23e79ce35ffe"))
+(symbol (lib_id "power:GND") (at 38.10 179.07 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "96138c7f-8ba2-51ca-9b42-3c7244428a87")
+  (property "Reference" "#PWR020" (at 38.10 174.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 38.10 183.27 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR020") (unit 1)))))
-(wire (pts (xy 363.22 99.06) (xy 360.68 99.06)) (stroke (width 0) (type default)) (uuid "eb4bee23-0600-576c-b6ee-8521594ba1a8"))
-(label "SCL" (at 360.68 99.06 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f596af13-3217-5fcf-9ad0-b89647c1d517"))
-(wire (pts (xy 363.22 101.60) (xy 360.68 101.60)) (stroke (width 0) (type default)) (uuid "1dd8df19-69a7-583f-bd06-9c3fd8a2eb22"))
-(label "SDA" (at 360.68 101.60 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fc33bd87-a26a-5e8a-85cf-5b472d3b7fbc"))
-(symbol (lib_id "power:PWR_FLAG") (at 20.32 160.02 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "58d47c32-af08-5b49-8251-eb30fa5a10da")
-  (property "Reference" "#FLG01" (at 20.32 155.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "PWR_FLAG" (at 20.32 165.02 0) (effects (font (size 1.27 1.27))))
-  
-  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#FLG01") (unit 1)))))
-(wire (pts (xy 20.32 160.02) (xy 20.32 162.56)) (stroke (width 0) (type default)) (uuid "5aaa3562-c600-559c-bf29-5e844473cc90"))
-(symbol (lib_id "power:GND") (at 20.32 162.56 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "3ca7bfb0-e12d-5fc6-81b8-7651b1823d1e")
-  (property "Reference" "#PWR021" (at 20.32 157.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 20.32 166.76 0) (effects (font (size 1.27 1.27))))
+(symbol (lib_id "Device:R") (at 53.34 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6691e9eb-ccf4-5f8b-b78d-73b020999fe3")
+  (property "Reference" "R6" (at 58.94 171.12 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "470k" (at 60.54 173.92 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 53.34 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 53.34 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 470k, 0805" (at 53.34 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "470k 1% 0805" (at 53.34 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R6") (unit 1)))))
+(wire (pts (xy 53.34 168.91) (xy 53.34 166.37)) (stroke (width 0) (type default)) (uuid "95f3ec2e-2916-5e3d-9817-547e4278562c"))
+(label "SWITCHES" (at 53.34 166.37 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f46b3cc1-8d29-5f3b-86ce-30eeec9b7a5c"))
+(wire (pts (xy 53.34 176.53) (xy 53.34 179.07)) (stroke (width 0) (type default)) (uuid "0f378b6e-9e8c-5832-b842-32e65c6911d2"))
+(label "RAIN" (at 53.34 179.07 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d4e4448f-e3a0-5bea-a79c-155c852b068d"))
+(symbol (lib_id "Device:R") (at 66.04 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a48c023b-af3c-52cf-820e-576c8a70f949")
+  (property "Reference" "R7" (at 71.64 171.12 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1k" (at 72.44 173.92 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 66.04 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 66.04 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 1k, 0805" (at 66.04 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "1k 1% 0805" (at 66.04 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R7") (unit 1)))))
+(wire (pts (xy 66.04 168.91) (xy 66.04 166.37)) (stroke (width 0) (type default)) (uuid "d0727daa-ae40-5c9b-90f4-fc10b09fc5cf"))
+(label "SWITCHES" (at 66.04 166.37 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2a71898d-0723-5391-adf9-8d6469725c92"))
+(wire (pts (xy 66.04 176.53) (xy 66.04 179.07)) (stroke (width 0) (type default)) (uuid "f46ccd97-9fae-5836-84a9-b7aa6f9a8bdf"))
+(label "ROTOR_IN" (at 66.04 179.07 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c752de65-d5cb-503e-99af-78276b05b4d2"))
+(symbol (lib_id "Device:C") (at 78.74 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fadfadfb-4d66-52f6-8ff3-11a972b655de")
+  (property "Reference" "C5" (at 84.34 171.12 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "4.7nF" (at 86.34 173.92 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 78.74 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 78.74 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 4.7nF, C0G 50 V, 0805" (at 78.74 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "4.7nF C0G 50 V 0805" (at 78.74 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "C5") (unit 1)))))
+(wire (pts (xy 78.74 168.91) (xy 78.74 166.37)) (stroke (width 0) (type default)) (uuid "9b0c03aa-7417-55d1-85dd-9c1de1ed90d7"))
+(label "ROTOR_IN" (at 78.74 166.37 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a65617d4-420e-55c5-a4b0-91c474ef6e4a"))
+(wire (pts (xy 78.74 176.53) (xy 78.74 179.07)) (stroke (width 0) (type default)) (uuid "267df4b5-b6d7-50dc-a78b-6fff20bde3d5"))
+(label "ROTOR" (at 78.74 179.07 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e549aa99-76f6-51a9-a20e-a0b21af73926"))
+(symbol (lib_id "Device:R") (at 93.98 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac2b9790-d6c0-57f9-bdb0-d57f2db00e0a")
+  (property "Reference" "R8" (at 99.58 171.12 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1M" (at 100.38 173.92 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 93.98 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 93.98 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 1M, 0805" (at 93.98 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "1M 1% 0805" (at 93.98 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "R8") (unit 1)))))
+(wire (pts (xy 93.98 168.91) (xy 93.98 166.37)) (stroke (width 0) (type default)) (uuid "09605b2d-d2f7-5310-a1e6-0d86a85d835e"))
+(label "ROTOR_IN" (at 93.98 166.37 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "daf874d8-78c5-5939-bfb9-ffdf70fed310"))
+(wire (pts (xy 93.98 176.53) (xy 93.98 179.07)) (stroke (width 0) (type default)) (uuid "65f12433-d423-5e90-b802-d4af5063723a"))
+(label "ROTOR" (at 93.98 179.07 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "337161a5-005d-51a7-aa91-91442430a6af"))
+(rectangle (start 114.30 144.78) (end 180.34 172.72) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "05428f99-1455-59e9-9b87-1fd5d28c45ed"))
+(text "Air pressure board (GY-BMP280)" (exclude_from_sim no) (at 115.80 143.78 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "5c702716-6a3b-5fce-b768-f5a0e8fffe30"))
+(symbol (lib_id "Connector_Generic:Conn_01x04") (at 134.62 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "7e896b74-a9f3-530f-97e0-a60bed1f3853")
+  (property "Reference" "J5" (at 134.62 150.94 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "PRESSURE" (at 134.62 166.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "boodskap:Wires_1x04_P2.54mm" (at 134.62 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 134.62 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "4 holes for soldered wires" (at 134.62 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "" (at 134.62 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "J5") (unit 1)))))
+(wire (pts (xy 129.54 154.94) (xy 127.00 154.94)) (stroke (width 0) (type default)) (uuid "424eb638-d41e-5e4e-92cd-e28a05733924"))
+(symbol (lib_id "power:+3V3") (at 127.00 154.94 90) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "3ca7bfb0-e12d-5fc6-81b8-7651b1823d1e")
+  (property "Reference" "#PWR021" (at 127.00 149.94 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "+3V3" (at 122.00 154.94 90) (effects (font (size 1.27 1.27))))
   
   (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR021") (unit 1)))))
-(text "PROTOTYPE. This board has not been made or tested. Someone qualified must review it before it is ordered.\nNo mains voltage on this board.\nPins as in weather_station.ino: D0 rotor and rain switch together, D6 SCL, D7 SDA.\nD0 levels: rain switch open 100 %, closed 82 %. With the rotor's switch closed 91 % and 76 %." (exclude_from_sim no) (at 35.32 155.02 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "de4d7b27-c0a0-59c8-a7a8-f75b2aa1c5b7"))
+(wire (pts (xy 129.54 157.48) (xy 127.00 157.48)) (stroke (width 0) (type default)) (uuid "e8f0e53b-879b-5e27-a8c5-d9d7c15943eb"))
+(symbol (lib_id "power:GND") (at 127.00 157.48 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e0f46962-2a98-5a12-8970-f8f02ef9cbcf")
+  (property "Reference" "#PWR022" (at 127.00 152.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 122.00 157.48 90) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR022") (unit 1)))))
+(wire (pts (xy 129.54 160.02) (xy 127.00 160.02)) (stroke (width 0) (type default)) (uuid "aeae2060-7650-5cf4-a9cb-07880b0a7538"))
+(label "SCL" (at 127.00 160.02 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a461baef-4e42-575b-a955-adceac6db1f3"))
+(wire (pts (xy 129.54 162.56) (xy 127.00 162.56)) (stroke (width 0) (type default)) (uuid "56195e1a-f0b7-503e-b985-d1d97506e4c2"))
+(label "SDA" (at 127.00 162.56 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b5ffe409-bb82-5647-b81a-50c7cf26376d"))
+(symbol (lib_id "power:PWR_FLAG") (at 20.32 220.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "58d47c32-af08-5b49-8251-eb30fa5a10da")
+  (property "Reference" "#FLG01" (at 20.32 215.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "PWR_FLAG" (at 20.32 225.98 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#FLG01") (unit 1)))))
+(wire (pts (xy 20.32 220.98) (xy 20.32 223.52)) (stroke (width 0) (type default)) (uuid "e60f1d1d-f39a-58c8-b989-a2ab4f25bf93"))
+(symbol (lib_id "power:GND") (at 20.32 223.52 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "f2bfcd7d-3361-5441-b5ed-c00df379727b")
+  (property "Reference" "#PWR023" (at 20.32 218.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 20.32 227.72 0) (effects (font (size 1.27 1.27))))
+  
+  (instances (project "weather_station" (path "/a9123013-d264-5088-80d8-7288130c60a3" (reference "#PWR023") (unit 1)))))
+(text "PROTOTYPE. This board has not been made or tested. Someone qualified must review it before it is ordered.\nNo mains voltage on this board.\nPins as in weather_station.ino: D0 rotor and rain switch together, D6 SCL, D7 SDA.\nD0 levels: rain switch open 100 %, closed 82 %. With the rotor's switch closed 91 % and 76 %." (exclude_from_sim no) (at 35.32 215.98 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "de4d7b27-c0a0-59c8-a7a8-f75b2aa1c5b7"))
 (sheet_instances (path "/" (page "1")))
 (embedded_fonts no))

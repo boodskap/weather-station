@@ -201,6 +201,7 @@ The board replaces the wiring inside the case. The radio boards are the same bou
 - **Files:** [`hardware/pcb`](hardware/pcb) is a KiCad 9 project. In [`fabrication`](hardware/pcb/fabrication) are the Gerber files, parts list, placement list, schematic and assembly drawing.
 - **Order:** 2 layers, 1.6 mm, lead-free finish. The shop part numbers are left empty, so choose the parts and check their direction in the maker's preview.
 - **What differs from the wiring:** D0 does not reach the radio board, so **no pin has to be cut**. A transistor guards against a reversed battery, and there are capacitors at the radio and at the mast's supply.
+- **Surge protection:** two chips (U3 and U4, USBLC6-2SC6) sit right at the mast's plug, one for SCL and SDA and one for the two switches. They are meant to take static and the spikes that distant lightning puts on the cable. They do not help against a direct or near strike. The hand wiring does not have them.
 - **Plugs:** `BATTERY` is JST PH, 2-pin. `SOLAR` is JST XH, 2-pin. `HEAT SW` is XH, 3-pin, and uses the outer two. `MAST` is XH, 6-pin, in the same order as the table above. The cell and the panel need these plugs in place of the ones in the parts list. The pressure board is soldered to the four holes marked `PRESSURE` with short wires.
 - **In the case:** the board needs the 38 mm hood. The height of the radio boards is our estimate, so measure yours first.
   1. **Cut every soldered pin under the board to 2 mm or less, and stick insulating (Kapton) tape over the heads of the tray's three steel screws.** By our drawing the nearest pins pass only about 0.3 mm from two of them, and a touch could short the supply.
@@ -424,7 +425,7 @@ These figures count on a compass board and an air sensor board without a lamp th
 
   These are for a typical good print. In the same check **a poor print would break in the gust**, which is why we ask for the [pull test](#test-every-print-by-pulling-it). Not checked: screws, bolts, bearings, wire ropes, pipe threads, wall clamps, whether the frame rings in step with the wind, and years of sun and shaking.
 - **The vane is not a handle.** It could break if somebody grabs it with 10 kg.
-- **Lightning.** A metal pole in an open place can attract it. Do not make it the highest point near a house, ask an electrician about earthing, and stay away from it in a storm.
+- **Lightning.** A metal pole in an open place can attract it. Do not make it the highest point near a house, ask an electrician about earthing, and stay away from it in a storm. The circuit board's surge chips are only for static and distant storms, and do not change this.
 - **Heavy rain reads low**, above about 90 mm an hour even more so, because the station may miss a tip while it sends. Drizzle can dry in the funnel. Snow and hail are not measured properly.
 - **The air can read too warm.** The shield has no fan. [A study by TU Wien](https://www.mdpi.com/1424-8220/24/5/1564) found up to 2.8 °C for such a shield in sun without wind.
 - **The direction** can be some degrees off, because the steel frame bends the magnet's field. The program corrects a shifted circle, but not a squashed one.
