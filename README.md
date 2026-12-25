@@ -205,7 +205,7 @@ The board replaces the wiring inside the case. The radio boards are the same bou
 - **In the case:** the board needs the 38 mm hood. The height of the radio boards is our estimate, so measure yours first.
   1. **Cut every soldered pin under the board to 2 mm or less, and stick insulating (Kapton) tape over the heads of the tray's three steel screws.** By our drawing the nearest pins pass only about 0.3 mm from two of them, and a touch could short the supply.
   2. Lay the board on 2.5 mm thick foam tape that does not conduct. No screws here, because the battery is right below.
-  3. Stick a pad of soft foam, about 10 × 15 mm and **5 mm thick**, on top of the LoRa board, clear of the sunshade's nuts. The closed hood then keeps the board down. The gap there is about 4 mm by our drawing, and the pad should be 1 to 1.5 mm thicker than your gap, so that it only touches lightly. Cable ties cannot hold this board.
+  3. Stick a pad of soft foam, about 10 × 12 mm and **7 mm thick**, on the flat top of the LoRa board: between its two rows of pin tips, at the end away from its button. The closed hood then keeps the board down. The gap to the hood's roof is 5.7 mm in the 3D model. **Measure yours, and take foam 1 to 1.5 mm thicker.** Cable ties cannot hold this board.
 
 **Building it**
 
