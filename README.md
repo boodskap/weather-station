@@ -200,6 +200,8 @@ The board replaces the wiring inside the case. The radio boards are the same bou
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it.
 
+**Try its shape on paper first.** Print the [paper template](hardware/pcb/fabrication/weather_station_paper_template.pdf) on A4 at 100 % ("Actual size"), check its rulers, stick it on card, cut it out and lay it in the printed case. It shows the outline, the screw holes and the height, not the circuit.
+
 - **Files:** [`hardware/pcb`](hardware/pcb) is a KiCad 9 project. In [`fabrication`](hardware/pcb/fabrication) are the Gerber files, parts list, placement list, schematic and assembly drawing.
 - **Order:** 2 layers, 1.6 mm, lead-free finish. The shop part numbers are left empty, so choose the parts and check their direction in the maker's preview.
 - **What differs from the wiring:** D0 does not reach the radio board, so **no pin has to be cut**. A transistor guards against a reversed battery, and there are capacitors at the radio and at the mast's supply.
