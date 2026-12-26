@@ -226,7 +226,7 @@ The program loads from the Arduino IDE over USB-C. **Fit the antenna before you 
    ```sh
    python3 -c "import secrets; print(', '.join('0x%02X' % b for b in secrets.token_bytes(16)))"
    ```
-4. Open `firmware/weather_station`, choose **Seeed XIAO nRF52840**, and upload. If the port does not appear, press the reset button twice quickly.
+4. Open `firmware/weather_station`, choose **Seeed XIAO nRF52840**, and upload. If the port does not appear, press the reset button twice quickly. Do that too when the solar panel is plugged in: to save power the sensor turns its USB part off in the sun, and looks for a computer only every ten minutes. Or unplug the panel first.
 
 ## Assembly
 
