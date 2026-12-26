@@ -4,6 +4,10 @@ A solar weather station that you can print and build yourself. It measures wind 
 
 ![The weather station: a cup rotor and a solar case on the left, a wind vane in the middle, and a rain funnel with an air shield under it on the right, all on a frame of steel pipe](docs/images/hero.png)
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a proof of concept. The program compiles for the board and is tested on a computer with pretend sensors, and the strength is only calculated. Nothing has been printed, wired, run on a real board or tried in wind or rain yet. Have someone qualified check the design, the mounting and the wiring before you put it up. **Never mount it above a place where people walk, sit or park, and never near a power line.** Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
 
@@ -189,9 +193,7 @@ With plugs, all soldering is finished before the battery comes near. The battery
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#weather-station).
 
 The board replaces the wiring inside the case. The radio boards are the same bought ones, and the program does not change.
 
